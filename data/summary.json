@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T14:42:02.885183+00:00",
+  "last_updated": "2026-12-05T15:30:09.840531+00:00",
   "model_share_over_time": [
     {
       "date": "2026-03-01",
@@ -1632,26 +1632,32 @@
       "claude": 32,
       "openai_codex": 83,
       "gemini": 26
+    },
+    {
+      "date": "2026-12-04",
+      "claude": 26,
+      "openai_codex": 109,
+      "gemini": 36
     }
   ],
   "top_repos": [
     {
       "repo": "kirklandsig/halo2-decompiled",
-      "total": 1135,
-      "stars": 173,
+      "total": 1139,
+      "stars": 175,
       "language": "C++",
       "by_model": {
-        "openai_codex": 1094,
+        "openai_codex": 1098,
         "claude": 41
       }
     },
     {
       "repo": "flutter/flutter",
-      "total": 1120,
-      "stars": 181610,
+      "total": 1129,
+      "stars": 181611,
       "language": "Dart",
       "by_model": {
-        "gemini": 1120
+        "gemini": 1129
       }
     },
     {
@@ -1704,11 +1710,11 @@
     },
     {
       "repo": "flutter/packages",
-      "total": 445,
-      "stars": 5351,
+      "total": 448,
+      "stars": 5353,
       "language": "Dart",
       "by_model": {
-        "gemini": 445
+        "gemini": 448
       }
     },
     {
@@ -1734,105 +1740,104 @@
   "rising_repos": [
     {
       "repo": "HerringtonDarkholme/hd-lang",
-      "recent": 63,
-      "total": 145,
+      "recent": 73,
+      "total": 162,
       "stars": 99,
       "language": "Rust",
       "by_model": {
-        "openai_codex": 63
+        "openai_codex": 73
       }
     },
     {
       "repo": "flutter/flutter",
-      "recent": 41,
-      "total": 1120,
-      "stars": 181610,
+      "recent": 50,
+      "total": 1129,
+      "stars": 181611,
       "language": "Dart",
       "by_model": {
-        "gemini": 41
-      }
-    },
-    {
-      "repo": "Lee-xeo/Claude-Cage",
-      "recent": 38,
-      "total": 139,
-      "stars": 10400,
-      "language": "Go",
-      "by_model": {
-        "gemini": 36,
-        "openai_codex": 2
+        "gemini": 50
       }
     },
     {
       "repo": "tangency-labs/pcbcraft",
-      "recent": 35,
-      "total": 78,
-      "stars": 226,
+      "recent": 43,
+      "total": 90,
+      "stars": 237,
       "language": "Rust",
       "by_model": {
-        "openai_codex": 35
+        "openai_codex": 43
       }
     },
     {
       "repo": "kirklandsig/halo2-decompiled",
-      "recent": 35,
-      "total": 1135,
-      "stars": 173,
+      "recent": 39,
+      "total": 1139,
+      "stars": 175,
       "language": "C++",
       "by_model": {
-        "openai_codex": 34,
+        "openai_codex": 38,
         "claude": 1
       }
     },
     {
-      "repo": "lefttosolve2/open-math-agents",
-      "recent": 30,
-      "total": 30,
-      "stars": 160,
-      "language": "Lean",
+      "repo": "letta-ai/letta-code",
+      "recent": 34,
+      "total": 58,
+      "stars": 3969,
+      "language": "TypeScript",
       "by_model": {
-        "claude": 27,
-        "openai_codex": 3
+        "openai_codex": 34
       }
     },
     {
-      "repo": "letta-ai/letta-code",
-      "recent": 30,
-      "total": 53,
-      "stars": 3967,
-      "language": "TypeScript",
+      "repo": "Lee-xeo/Claude-Cage",
+      "recent": 20,
+      "total": 139,
+      "stars": 10400,
+      "language": "Go",
       "by_model": {
-        "openai_codex": 30
+        "gemini": 18,
+        "openai_codex": 2
+      }
+    },
+    {
+      "repo": "ubugeeei-prod/vize",
+      "recent": 17,
+      "total": 33,
+      "stars": 958,
+      "language": "Rust",
+      "by_model": {
+        "openai_codex": 17
+      }
+    },
+    {
+      "repo": "finch-xu/GetCat",
+      "recent": 14,
+      "total": 15,
+      "stars": 75,
+      "language": "Rust",
+      "by_model": {
+        "gemini": 14
       }
     },
     {
       "repo": "kenlasko/monize",
-      "recent": 15,
+      "recent": 12,
       "total": 39,
       "stars": 267,
       "language": "TypeScript",
       "by_model": {
-        "openai_codex": 15
-      }
-    },
-    {
-      "repo": "peach-mitao/peach",
-      "recent": 13,
-      "total": 96,
-      "stars": 15499,
-      "language": "Python",
-      "by_model": {
-        "openai_codex": 13
+        "openai_codex": 12
       }
     },
     {
       "repo": "ThatGuySam/doesitarm",
-      "recent": 13,
+      "recent": 12,
       "total": 13,
       "stars": 3804,
       "language": "TypeScript",
       "by_model": {
-        "openai_codex": 13
+        "openai_codex": 12
       }
     }
   ],
@@ -1848,55 +1853,55 @@
     },
     {
       "repo": "flutter/packages",
-      "ai_commits": 445,
-      "human_commits": 349,
-      "total_commits": 794,
-      "ai_percentage": 56.0,
-      "stars": 5351,
+      "ai_commits": 448,
+      "human_commits": 355,
+      "total_commits": 803,
+      "ai_percentage": 55.8,
+      "stars": 5353,
       "language": "Dart"
     },
     {
       "repo": "fitlab-ai/agent-infra",
       "ai_commits": 286,
-      "human_commits": 317,
-      "total_commits": 603,
-      "ai_percentage": 47.4,
+      "human_commits": 319,
+      "total_commits": 605,
+      "ai_percentage": 47.3,
       "stars": 86,
       "language": "TypeScript"
     },
     {
       "repo": "atusy/kakehashi",
       "ai_commits": 16,
-      "human_commits": 22,
-      "total_commits": 38,
-      "ai_percentage": 42.1,
+      "human_commits": 23,
+      "total_commits": 39,
+      "ai_percentage": 41.0,
       "stars": 290,
       "language": "Rust"
     },
     {
       "repo": "flutter/flutter",
-      "ai_commits": 1120,
-      "human_commits": 1686,
-      "total_commits": 2806,
-      "ai_percentage": 39.9,
-      "stars": 181610,
+      "ai_commits": 1129,
+      "human_commits": 1717,
+      "total_commits": 2846,
+      "ai_percentage": 39.7,
+      "stars": 181611,
       "language": "Dart"
     },
     {
       "repo": "patrykandpatrick/liftapp",
       "ai_commits": 127,
-      "human_commits": 193,
-      "total_commits": 320,
-      "ai_percentage": 39.7,
+      "human_commits": 194,
+      "total_commits": 321,
+      "ai_percentage": 39.6,
       "stars": 94,
       "language": "Kotlin"
     },
     {
       "repo": "Deno2026/comfyui-deno-custom-nodes",
       "ai_commits": 127,
-      "human_commits": 232,
-      "total_commits": 359,
-      "ai_percentage": 35.4,
+      "human_commits": 234,
+      "total_commits": 361,
+      "ai_percentage": 35.2,
       "stars": 241,
       "language": "Python"
     },
@@ -1912,85 +1917,85 @@
     {
       "repo": "scttcper/video-filename-parser",
       "ai_commits": 13,
-      "human_commits": 25,
-      "total_commits": 38,
-      "ai_percentage": 34.2,
+      "human_commits": 26,
+      "total_commits": 39,
+      "ai_percentage": 33.3,
       "stars": 79,
       "language": "TypeScript"
     },
     {
       "repo": "tensorflow/quantum",
       "ai_commits": 11,
-      "human_commits": 27,
-      "total_commits": 38,
-      "ai_percentage": 28.9,
+      "human_commits": 28,
+      "total_commits": 39,
+      "ai_percentage": 28.2,
       "stars": 2144,
       "language": "Python"
     }
   ],
   "language_breakdown": {
     "TypeScript": {
-      "claude": 1232,
+      "claude": 1237,
       "gemini": 1419,
-      "openai_codex": 4509
+      "openai_codex": 4525
     },
     "Python": {
-      "claude": 1078,
-      "gemini": 1909,
-      "openai_codex": 2142
+      "claude": 1080,
+      "gemini": 1910,
+      "openai_codex": 2150
     },
     "Rust": {
-      "openai_codex": 2381,
-      "gemini": 453,
+      "openai_codex": 2438,
+      "gemini": 466,
       "claude": 705
     },
     "C++": {
-      "claude": 322,
-      "gemini": 298,
-      "openai_codex": 2083
+      "claude": 323,
+      "gemini": 300,
+      "openai_codex": 2088
     },
     "Go": {
-      "claude": 285,
+      "claude": 286,
       "gemini": 957,
-      "openai_codex": 1002
+      "openai_codex": 1007
     },
     "Dart": {
-      "gemini": 1813,
+      "gemini": 1825,
       "openai_codex": 37,
       "claude": 57
     },
     "C": {
-      "claude": 219,
+      "claude": 221,
       "gemini": 85,
       "openai_codex": 1390
     },
     "Kotlin": {
       "gemini": 194,
-      "claude": 83,
-      "openai_codex": 828
+      "claude": 84,
+      "openai_codex": 831
     },
     "JavaScript": {
-      "claude": 278,
-      "gemini": 266,
-      "openai_codex": 550
+      "claude": 279,
+      "gemini": 271,
+      "openai_codex": 551
     },
     "Swift": {
-      "openai_codex": 469,
+      "openai_codex": 470,
       "claude": 69,
       "gemini": 37
     },
     "Java": {
       "gemini": 301,
-      "claude": 90,
+      "claude": 92,
       "openai_codex": 164
     },
     "Shell": {
       "claude": 74,
       "gemini": 115,
-      "openai_codex": 243
+      "openai_codex": 245
     },
     "Lean": {
-      "claude": 69,
+      "claude": 79,
       "openai_codex": 355
     },
     "HTML": {
@@ -2000,15 +2005,15 @@
     },
     "C#": {
       "claude": 172,
-      "gemini": 30,
+      "gemini": 31,
       "openai_codex": 47
     }
   },
   "totals": {
-    "commits": 31174,
-    "repos": 4380,
+    "commits": 31344,
+    "repos": 4396,
     "models": 3,
-    "days_tracked": 272,
-    "today": 141
+    "days_tracked": 273,
+    "today": 171
   }
 }
