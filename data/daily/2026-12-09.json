@@ -1,0 +1,1566 @@
+{
+  "date": "2026-12-09",
+  "commits": [
+    {
+      "sha": "618c691471a7df3e195256235c6b84ff7135345d",
+      "repo": "dormancygrace/NanoKVM-OS",
+      "model": "claude",
+      "date": "2026-12-10T01:59:57.000+02:00",
+      "language": "C++",
+      "stars": 80
+    },
+    {
+      "sha": "5339ffcae7fe803cfc68632c288a70cec79d098b",
+      "repo": "LernerLab/GuPPy",
+      "model": "claude",
+      "date": "2026-12-09T15:59:54.000-08:00",
+      "language": "Python",
+      "stars": 93
+    },
+    {
+      "sha": "77549e0286a058e6cf8065d3b2f1b17a553531fe",
+      "repo": "civitai/civitai",
+      "model": "claude",
+      "date": "2026-12-09T19:59:53.000-04:00",
+      "language": "TypeScript",
+      "stars": 7337
+    },
+    {
+      "sha": "653a5b1a38846a1c849469b8986b692ebbf78ef3",
+      "repo": "wingedsheep/argentum-engine",
+      "model": "claude",
+      "date": "2026-12-10T00:59:51.000+01:00",
+      "language": "Kotlin",
+      "stars": 90
+    },
+    {
+      "sha": "972d7b3447c7e1b935578157a8fd8bcf78bfc7ab",
+      "repo": "gianlucamazza/xllama",
+      "model": "claude",
+      "date": "2026-12-09T23:59:48.000Z",
+      "language": "C++",
+      "stars": 102
+    },
+    {
+      "sha": "9c6eefd114830d3467582b6edcef722db853019a",
+      "repo": "readest/readest",
+      "model": "claude",
+      "date": "2026-12-10T07:59:41.000+08:00",
+      "language": "TypeScript",
+      "stars": 27208
+    },
+    {
+      "sha": "65797fb1b8815f4d7ee0128de817e8e063767b1a",
+      "repo": "hazemdawahi/fewer",
+      "model": "claude",
+      "date": "2026-12-09T16:59:39.000-07:00",
+      "language": "Rust",
+      "stars": 72
+    },
+    {
+      "sha": "9f9f2252c8f7c327ee44a17c4e58c91d760843f4",
+      "repo": "edmozley/freeitsm",
+      "model": "claude",
+      "date": "2026-12-09T23:59:35.000Z",
+      "language": "PHP",
+      "stars": 145
+    },
+    {
+      "sha": "2de03f6be8e7798242c46e7843e1ce5825f48cb7",
+      "repo": "erp-mafia/accounted",
+      "model": "claude",
+      "date": "2026-12-09T23:59:35.000Z",
+      "language": "TypeScript",
+      "stars": 520
+    },
+    {
+      "sha": "a807ae35d8154297c602fba1cde87e59977f47c7",
+      "repo": "Imbad0202/academic-research-skills",
+      "model": "claude",
+      "date": "2026-12-10T07:59:34.000+08:00",
+      "language": "Python",
+      "stars": 60377
+    },
+    {
+      "sha": "b99ec6b7c9852303979b99e305b15eeb032240d3",
+      "repo": "domios-dev/domios",
+      "model": "claude",
+      "date": "2026-12-10T01:59:33.000+02:00",
+      "language": "Rust",
+      "stars": 83
+    },
+    {
+      "sha": "a37bd30b7d15573d52a07110f024fa89d86f60a2",
+      "repo": "skulitom/Pixelbolt",
+      "model": "claude",
+      "date": "2026-12-09T23:59:28.000Z",
+      "language": "JavaScript",
+      "stars": 175
+    },
+    {
+      "sha": "73d2cf3ad4ff89d0b57b71e06b1b4f92781044a6",
+      "repo": "ChristopherVR/ooxml",
+      "model": "claude",
+      "date": "2026-12-10T09:59:28.000+10:00",
+      "language": "TypeScript",
+      "stars": 60
+    },
+    {
+      "sha": "c83cc8ba2019e4ed8c3159bd717b501c79638b66",
+      "repo": "BrokkAi/mjolnir",
+      "model": "claude",
+      "date": "2026-12-09T23:59:25.000Z",
+      "language": "Go",
+      "stars": 135
+    },
+    {
+      "sha": "e0e871f781281d44784c9476c2359bf06ecc24cf",
+      "repo": "adam0307a/freemux",
+      "model": "claude",
+      "date": "2026-12-10T02:59:16.000+03:00",
+      "language": "Rust",
+      "stars": 60
+    },
+    {
+      "sha": "008bc6035f4e40a73dae364287821614e445bbda",
+      "repo": "PcmHammer/PcmHammer",
+      "model": "claude",
+      "date": "2026-12-09T18:59:08.000-05:00",
+      "language": "C#",
+      "stars": 132
+    },
+    {
+      "sha": "b2e240b8785a7cc19cd38050198b69db397ec51c",
+      "repo": "PcmHammer/PcmHammer",
+      "model": "claude",
+      "date": "2026-12-09T18:59:08.000-05:00",
+      "language": "C#",
+      "stars": 132
+    },
+    {
+      "sha": "d979e81271acfcdbf0bd17a1da94ca5101580128",
+      "repo": "PcmHammer/PcmHammer",
+      "model": "claude",
+      "date": "2026-12-09T18:59:07.000-05:00",
+      "language": "C#",
+      "stars": 132
+    },
+    {
+      "sha": "65b668bdb97b48f23ea51fdd7532b330bc6a6a5f",
+      "repo": "PcmHammer/PcmHammer",
+      "model": "claude",
+      "date": "2026-12-09T18:59:07.000-05:00",
+      "language": "C#",
+      "stars": 132
+    },
+    {
+      "sha": "c5345207a086ff16cbddea1ebf06c1e3a10116a6",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-10T08:59:20.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "4202047972d66004ff002a5c27d86bd180393aa6",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-10T08:58:20.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "77bab46731c4ca904836e02b3e12f0af9162f90b",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-10T08:58:12.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "7c2163c4262eac0c06c7fca92c23d55ebf45a4f1",
+      "repo": "zoonk/zoonk",
+      "model": "openai_codex",
+      "date": "2026-12-09T20:55:50.000-03:00",
+      "language": "TypeScript",
+      "stars": 158
+    },
+    {
+      "sha": "76aec698e092d46a5feaf662bbb0ec2248aae378",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-10T08:54:45.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "6f32c33609424f3f0b720be5201bc058e6f33cad",
+      "repo": "ldclabs/ic-panda",
+      "model": "openai_codex",
+      "date": "2026-12-10T07:53:51.000+08:00",
+      "language": "Rust",
+      "stars": 60
+    },
+    {
+      "sha": "07744f68a76c488462ac08af884dac21394f5033",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-10T08:53:43.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "45802f8444dc6ee9ab688d50280191e5644f6664",
+      "repo": "mpereira/macbook-playbook",
+      "model": "openai_codex",
+      "date": "2026-12-10T00:52:58.000+01:00",
+      "language": "Python",
+      "stars": 226
+    },
+    {
+      "sha": "0436fcb8c6c4bc1f1b02645832d38ba18d6a6d26",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-10T08:52:18.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "93e1d2020821da5669dd57ac652ac9daec57d401",
+      "repo": "block/buzz-app",
+      "model": "openai_codex",
+      "date": "2026-12-09T15:50:35.000-08:00",
+      "language": "TypeScript",
+      "stars": 340
+    },
+    {
+      "sha": "18725608f5368d4bf0b20a19b170eb00820eae81",
+      "repo": "TIMISONG-dev/kernel_xiaomi_sm8250",
+      "model": "openai_codex",
+      "date": "2026-12-10T02:50:07.000+03:00",
+      "language": "C",
+      "stars": 55
+    },
+    {
+      "sha": "596516b2b8e7dd5b1b508d7efec9a151391833e8",
+      "repo": "TIMISONG-dev/kernel_xiaomi_sm8250",
+      "model": "openai_codex",
+      "date": "2026-12-10T02:49:58.000+03:00",
+      "language": "C",
+      "stars": 55
+    },
+    {
+      "sha": "466cf9036e4dff79d3d41e1590e9921f8869340f",
+      "repo": "TIMISONG-dev/kernel_xiaomi_sm8250",
+      "model": "openai_codex",
+      "date": "2026-12-10T02:49:58.000+03:00",
+      "language": "C",
+      "stars": 55
+    },
+    {
+      "sha": "2c273916d9886a98a073d279092797abcca534e6",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-10T08:49:21.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "a62de2cfa1d22faf5d40b2ac10f89d7ff633bf7c",
+      "repo": "TIMISONG-dev/kernel_xiaomi_sm8250",
+      "model": "openai_codex",
+      "date": "2026-12-10T02:48:05.000+03:00",
+      "language": "C",
+      "stars": 55
+    },
+    {
+      "sha": "4f4880f9675efbe7c7445e1a587c5b168db265ef",
+      "repo": "TIMISONG-dev/kernel_xiaomi_sm8250",
+      "model": "openai_codex",
+      "date": "2026-12-10T02:48:05.000+03:00",
+      "language": "C",
+      "stars": 55
+    },
+    {
+      "sha": "2859c8050ede9d176fc0fe9882f0d98ce0d9988a",
+      "repo": "TIMISONG-dev/kernel_xiaomi_sm8250",
+      "model": "openai_codex",
+      "date": "2026-12-10T02:48:05.000+03:00",
+      "language": "C",
+      "stars": 55
+    },
+    {
+      "sha": "025171a5ac4b0b907aeea71cd0d989c6b3a7b8a6",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-10T08:45:31.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "ccfd8f17e94344cf1b713cddba21ef19cc1a7e1e",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-10T08:45:24.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "7e170e6f1553875315b317f2da747511956fcf5d",
+      "repo": "PolicyEngine/policyengine-us",
+      "model": "openai_codex",
+      "date": "2026-12-09T18:36:42.000-05:00",
+      "language": "Python",
+      "stars": 183
+    },
+    {
+      "sha": "3a5c27a207f755ad97a4594973a93f6410a8d514",
+      "repo": "kenn-io/roborev",
+      "model": "openai_codex",
+      "date": "2026-12-09T23:36:30.000Z",
+      "language": "Go",
+      "stars": 1846
+    },
+    {
+      "sha": "edd333c54a739ff4e743f1bb540a54d3a4b5c253",
+      "repo": "Yharnam-Hunters/Paleblood",
+      "model": "openai_codex",
+      "date": "2026-12-10T00:34:21.000+01:00",
+      "language": "Python",
+      "stars": 241
+    },
+    {
+      "sha": "9027cf8f60efaef60b9acb97887530a3699b9c2d",
+      "repo": "tangency-labs/solidcraft",
+      "model": "openai_codex",
+      "date": "2026-12-10T00:34:13.000+01:00",
+      "language": "Rust",
+      "stars": 20890
+    },
+    {
+      "sha": "1708889147c52cb761f65adb5203f84756b429f5",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-10T08:21:58.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "e36b3a9b5f3d9d4bf7c4986141ca857a6d36621e",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-10T08:17:43.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "eded0d2d97b76556521e7c9c3fc93b278b17df1b",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-10T08:08:29.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "89e067c972356c23f91d65fedec5d668bb83a950",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-10T07:58:56.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "7a9e67cc41018400b3b64895180461ce2afb8c86",
+      "repo": "Servosity/msp-skills",
+      "model": "openai_codex",
+      "date": "2026-12-09T17:53:08.000-05:00",
+      "language": "Go",
+      "stars": 96
+    },
+    {
+      "sha": "eb48e385d138f94889954d3661ef46255f769e12",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-10T07:50:48.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "abccd84979321f30ac7431ef1a9c0c5c12af5532",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-10T07:47:32.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "01ecf141c6bf95b547be8bf2bd7833eef1d9de05",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-10T07:43:15.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "7020456792142862417a445d062bd20aea7bec18",
+      "repo": "zcash/librustzcash",
+      "model": "openai_codex",
+      "date": "2026-12-09T15:40:34.000-07:00",
+      "language": "Rust",
+      "stars": 416
+    },
+    {
+      "sha": "287e00b25f2a1b68c3154cd13b6834ea30154ea2",
+      "repo": "zcash/librustzcash",
+      "model": "openai_codex",
+      "date": "2026-12-09T15:39:48.000-07:00",
+      "language": "Rust",
+      "stars": 416
+    },
+    {
+      "sha": "10669628dad442ae08c591a47df4229ab4d042ec",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-10T07:39:12.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "705084d83e77523ebf3ecf287997b41222e418c2",
+      "repo": "zcash/librustzcash",
+      "model": "openai_codex",
+      "date": "2026-12-09T15:38:55.000-07:00",
+      "language": "Rust",
+      "stars": 416
+    },
+    {
+      "sha": "a763b056482b34af7cf49c494b9200bfac635e5c",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-10T07:35:18.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "079ca0ebe513c9a9500042fc5a471a408ce76190",
+      "repo": "dolthub/doltlite",
+      "model": "openai_codex",
+      "date": "2026-12-09T14:34:21.000-08:00",
+      "language": "C",
+      "stars": 362
+    },
+    {
+      "sha": "cac9dd5341768a9ae8728e246c0761cda91c29a8",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-10T07:30:46.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "c1e8299510b420d81c023b1ef6946651f7adc164",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-10T07:30:19.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "dd46a3c5e3e7b650e9063e66cca5675647fa4fb5",
+      "repo": "letta-ai/letta-code",
+      "model": "openai_codex",
+      "date": "2026-12-09T14:30:17.000-08:00",
+      "language": "TypeScript",
+      "stars": 4000
+    },
+    {
+      "sha": "80ed266918888a442a0badb31db56b00c6acaa34",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-10T07:28:15.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "7c3da513936f45357fe351675f3af43ab1f3830b",
+      "repo": "PolicyEngine/policyengine-us",
+      "model": "openai_codex",
+      "date": "2026-12-09T17:27:57.000-05:00",
+      "language": "Python",
+      "stars": 183
+    },
+    {
+      "sha": "a5b0bcbc9b32c1708d9a6e31d42fd05fb7f89a81",
+      "repo": "yukiyokotani/office-open-xml-viewer",
+      "model": "openai_codex",
+      "date": "2026-12-10T07:26:31.000+09:00",
+      "language": "TypeScript",
+      "stars": 909
+    },
+    {
+      "sha": "a99fb40b833a0204025c1e49bbe0d964944e5a0f",
+      "repo": "Yharnam-Hunters/Paleblood",
+      "model": "openai_codex",
+      "date": "2026-12-09T23:22:10.000+01:00",
+      "language": "Python",
+      "stars": 241
+    },
+    {
+      "sha": "a4ffc204fc86c649da063285b700d6b1036470b7",
+      "repo": "kenn-io/kata",
+      "model": "openai_codex",
+      "date": "2026-12-09T22:15:52.000Z",
+      "language": "Go",
+      "stars": 555
+    },
+    {
+      "sha": "40986eb89a18b1a3a0ee401424227b1a0a84c063",
+      "repo": "XKNX/xknx-editor",
+      "model": "openai_codex",
+      "date": "2026-12-09T23:11:36.000+01:00",
+      "language": "Python",
+      "stars": 101
+    },
+    {
+      "sha": "413d39a5ae0e5c8ef273745dae51b06c998da73e",
+      "repo": "XKNX/xknx-editor",
+      "model": "openai_codex",
+      "date": "2026-12-09T23:09:57.000+01:00",
+      "language": "Python",
+      "stars": 101
+    },
+    {
+      "sha": "7628f899be06c952e36daa5e89f46404497e2bbc",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-10T06:59:11.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "fe012e95ccf4bc3dd30f6fa25b37d9ce4bca134a",
+      "repo": "nim-lang/Nim",
+      "model": "openai_codex",
+      "date": "2026-12-09T22:55:44.000+01:00",
+      "language": "Nim",
+      "stars": 18433
+    },
+    {
+      "sha": "caad9d2609a65b3b320e4e2af7635f9d20174659",
+      "repo": "airbnb/viaduct",
+      "model": "openai_codex",
+      "date": "2026-12-09T21:51:37.000Z",
+      "language": "Kotlin",
+      "stars": 188
+    },
+    {
+      "sha": "99b177e1c44b7426dc29b79fa0defb70c53f3fe2",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-10T06:49:14.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "5a84f2ac7dee6f3380bf1d44f5eaeb5848542409",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-10T06:47:42.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "892ce31fa224212338bcf33e922e184f86fedbf6",
+      "repo": "Servosity/msp-skills",
+      "model": "openai_codex",
+      "date": "2026-12-09T16:47:09.000-05:00",
+      "language": "Go",
+      "stars": 96
+    },
+    {
+      "sha": "18adb95afd440bb69f29ff3e2a9f6ab12e480369",
+      "repo": "PolicyEngine/policyengine-us",
+      "model": "openai_codex",
+      "date": "2026-12-09T16:37:23.000-05:00",
+      "language": "Python",
+      "stars": 183
+    },
+    {
+      "sha": "29f4330ce9cfcabd2812e6d0dce875b4f0ebfda0",
+      "repo": "omacom/omarchy",
+      "model": "openai_codex",
+      "date": "2026-12-09T22:32:52.000+01:00",
+      "language": "Shell",
+      "stars": 48424
+    },
+    {
+      "sha": "502f3b9514b0cfd25a9d15723d16bbce82450574",
+      "repo": "zoonk/zoonk",
+      "model": "openai_codex",
+      "date": "2026-12-09T18:21:51.000-03:00",
+      "language": "TypeScript",
+      "stars": 158
+    },
+    {
+      "sha": "bbaedda0fe058abc1764d3917bbb304cb219f429",
+      "repo": "jupyter-xeus/xeus-r",
+      "model": "openai_codex",
+      "date": "2026-12-09T22:04:46.000+01:00",
+      "language": "C++",
+      "stars": 62
+    },
+    {
+      "sha": "d47c92add5e665decbbb76dc15632deca4e0a4aa",
+      "repo": "dolthub/doltlite",
+      "model": "openai_codex",
+      "date": "2026-12-09T13:04:37.000-08:00",
+      "language": "C",
+      "stars": 362
+    },
+    {
+      "sha": "c2f51a99853b199344c2013a839cc1d25f42dc28",
+      "repo": "zcash/zips",
+      "model": "openai_codex",
+      "date": "2026-12-09T17:59:29.000-03:00",
+      "language": "TeX",
+      "stars": 318
+    },
+    {
+      "sha": "b0bc9af4a0c058b39488d7aff9212867038432b7",
+      "repo": "zcash/zips",
+      "model": "openai_codex",
+      "date": "2026-12-09T17:57:23.000-03:00",
+      "language": "TeX",
+      "stars": 318
+    },
+    {
+      "sha": "7ced0a08ad0c77740e7dfe42b3f9d66d9c813890",
+      "repo": "degenview/degenview",
+      "model": "openai_codex",
+      "date": "2026-12-09T21:57:09.000+01:00",
+      "language": "Rust",
+      "stars": 344
+    },
+    {
+      "sha": "5c227b63e93db672bfdf5ed22ccce19db4b7f281",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-10T05:52:07.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "8a401e96874078cd95ee74f1a5d096cd3d8f8b69",
+      "repo": "stripe/stripe-cli",
+      "model": "openai_codex",
+      "date": "2026-12-09T20:51:47.000Z",
+      "language": "Go",
+      "stars": 2247
+    },
+    {
+      "sha": "bbb27cf15c2ed8765de271dfdbf6d50320deb053",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-10T05:46:49.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "9c76163e05031a8fcdd9961124d521b6ffb28145",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-10T05:46:48.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "6803de40c7acdaa2ccad7d7f0c04e6f9be7e5516",
+      "repo": "dolthub/doltlite",
+      "model": "openai_codex",
+      "date": "2026-12-09T12:38:37.000-08:00",
+      "language": "C",
+      "stars": 362
+    },
+    {
+      "sha": "1e418cf8e241aab551d5de34bdfb66a538e5d1ed",
+      "repo": "dolthub/doltlite",
+      "model": "openai_codex",
+      "date": "2026-12-09T12:35:39.000-08:00",
+      "language": "C",
+      "stars": 362
+    },
+    {
+      "sha": "12affd76990ad70a24d63cda21c7ae6963c9741d",
+      "repo": "dolthub/doltlite",
+      "model": "openai_codex",
+      "date": "2026-12-09T12:35:39.000-08:00",
+      "language": "C",
+      "stars": 362
+    },
+    {
+      "sha": "d143f473394ab800ef0f6bbefe655d0cb425f6f9",
+      "repo": "dolthub/doltlite",
+      "model": "openai_codex",
+      "date": "2026-12-09T12:35:39.000-08:00",
+      "language": "C",
+      "stars": 362
+    },
+    {
+      "sha": "45c765769a49863724036d94740f504801b2b4ea",
+      "repo": "dolthub/doltlite",
+      "model": "openai_codex",
+      "date": "2026-12-09T12:35:39.000-08:00",
+      "language": "C",
+      "stars": 362
+    },
+    {
+      "sha": "1a81c07a92857511ae7c833a72100a6ef496945a",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-10T05:35:09.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "b890281d1d01769f836fe9be300597143d814f65",
+      "repo": "Speicherstadt/haben",
+      "model": "openai_codex",
+      "date": "2026-12-09T20:30:32.000Z",
+      "language": "TypeScript",
+      "stars": 952
+    },
+    {
+      "sha": "851d39dfa57a55a3805b4342561b9eb0fe7e4961",
+      "repo": "Speicherstadt/haben",
+      "model": "openai_codex",
+      "date": "2026-12-09T20:29:45.000Z",
+      "language": "TypeScript",
+      "stars": 952
+    },
+    {
+      "sha": "4ce83883548078f5e272de8229dc6b46aeb1833a",
+      "repo": "breez/spark-sdk",
+      "model": "openai_codex",
+      "date": "2026-12-09T12:28:40.000-08:00",
+      "language": "Rust",
+      "stars": 66
+    },
+    {
+      "sha": "8ed803025f1571419eee8e2a080d03637cf2ab6c",
+      "repo": "zcash/zips",
+      "model": "openai_codex",
+      "date": "2026-12-09T17:27:34.000-03:00",
+      "language": "TeX",
+      "stars": 318
+    },
+    {
+      "sha": "4fca88f947229da04babb990512b301056a7d73a",
+      "repo": "zcash/zips",
+      "model": "openai_codex",
+      "date": "2026-12-09T17:27:34.000-03:00",
+      "language": "TeX",
+      "stars": 318
+    },
+    {
+      "sha": "a84756ae8415bf99077d8f60cd6db4ec0016a05a",
+      "repo": "zcash/zips",
+      "model": "openai_codex",
+      "date": "2026-12-09T17:27:22.000-03:00",
+      "language": "TeX",
+      "stars": 318
+    },
+    {
+      "sha": "73b4f9b8c68dc8fbdad0006590cf508d5b6a482d",
+      "repo": "Speicherstadt/haben",
+      "model": "openai_codex",
+      "date": "2026-12-09T20:26:56.000Z",
+      "language": "TypeScript",
+      "stars": 952
+    },
+    {
+      "sha": "cf4bd453e7c689682cf130e0659ec11e25d7c44c",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-10T05:24:16.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "a3680b9fda4021db290e25ebc76a17e3914f6d8c",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-10T05:24:15.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "4d4ccb46d64ef267ea090d2877aa6ca628c705e9",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-10T05:22:29.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "1a82fe6bc0c8d3c9e9681488c36bd1d4d7e95284",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-10T05:17:03.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "193b38a70046cbaa4a28ccb6ba33204288a4b0cb",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-10T05:05:36.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "5401279cb40b89b1dbd59babc7133bfe8381faf9",
+      "repo": "TIMISONG-dev/kernel_xiaomi_sm8250",
+      "model": "openai_codex",
+      "date": "2026-12-09T23:02:19.000+03:00",
+      "language": "C",
+      "stars": 55
+    },
+    {
+      "sha": "f7a38345a34924c7b5db92e0f25a24d3d6b32d00",
+      "repo": "TIMISONG-dev/kernel_xiaomi_sm8250",
+      "model": "openai_codex",
+      "date": "2026-12-09T23:02:19.000+03:00",
+      "language": "C",
+      "stars": 55
+    },
+    {
+      "sha": "1424f0a78d41ecff96eb28a5dfc816d2fa47768c",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-10T04:59:38.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "216a9043aefd0e2dafe48c9431eddb1acb5c552c",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-10T04:56:55.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "7406b1aafbeebe5394c2965363df8b5fc0fdc7e2",
+      "repo": "stripe/stripe-ios",
+      "model": "openai_codex",
+      "date": "2026-12-09T14:55:18.000-05:00",
+      "language": "Swift",
+      "stars": 2578
+    },
+    {
+      "sha": "7700cc932c8d8971c78c8dac99ff30abb2eb9d43",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-10T04:54:20.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "17afeddeb05bacdbc1bdb7dbc16bf360de16e8e2",
+      "repo": "hajimehoshi/ekuma",
+      "model": "openai_codex",
+      "date": "2026-12-10T04:48:39.000+09:00",
+      "language": "Go",
+      "stars": 242
+    },
+    {
+      "sha": "0a61e566f950391ee1870d21572323b2d7a95c4a",
+      "repo": "cybersemics/em",
+      "model": "openai_codex",
+      "date": "2026-12-09T11:43:35.000-08:00",
+      "language": "TypeScript",
+      "stars": 359
+    },
+    {
+      "sha": "6940e6fb12d0c60d4e96130c4da5e94d72349055",
+      "repo": "hajimehoshi/ekuma",
+      "model": "openai_codex",
+      "date": "2026-12-10T04:38:46.000+09:00",
+      "language": "Go",
+      "stars": 242
+    },
+    {
+      "sha": "4c4441e116db05b124eb64bcf8c7eb4e343f3176",
+      "repo": "thedotmack/claude-mem",
+      "model": "openai_codex",
+      "date": "2026-12-09T11:37:27.000-08:00",
+      "language": "TypeScript",
+      "stars": 122494
+    },
+    {
+      "sha": "391e5e2707c115a864d29942004e3c1e06590884",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-10T04:35:05.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "7161821a81ea15c8ab170e32209a36e29844483a",
+      "repo": "thedotmack/claude-mem",
+      "model": "openai_codex",
+      "date": "2026-12-09T11:34:56.000-08:00",
+      "language": "TypeScript",
+      "stars": 122494
+    },
+    {
+      "sha": "a5bdba248112f5f8b5ca7621fe444379f09d8bbd",
+      "repo": "thedotmack/claude-mem",
+      "model": "openai_codex",
+      "date": "2026-12-09T11:33:40.000-08:00",
+      "language": "TypeScript",
+      "stars": 122494
+    },
+    {
+      "sha": "96b0c7b5b6c664e7aebc3030d8c149ad6e48a9b2",
+      "repo": "thedotmack/claude-mem",
+      "model": "openai_codex",
+      "date": "2026-12-09T11:32:51.000-08:00",
+      "language": "TypeScript",
+      "stars": 122494
+    },
+    {
+      "sha": "d687276943f1e170d24ddbf8dc30e52d016fe042",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-10T04:23:36.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "bc6f7bb0f9c58de74be2a8d5e4c23d93510a77cc",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-10T04:18:21.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "57665206e9d7fb08ce4a3df33d013288f22ab039",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-10T04:15:28.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "7953a8b05e0d34ace5bb652b285e3b65a013d9e9",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-10T04:11:27.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "906e6f734b32408e1e9af93cb66449a51322a9ba",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-10T04:10:57.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "fc1ef4aee3e82bfddc25b72434cde545abf48787",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-10T04:10:41.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "341022675f5af1aab61ab6cccc40d5f73e55b4bb",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-10T04:08:40.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "a58889d842c8b169fa11198fe74eabdf654079c5",
+      "repo": "hajimehoshi/ekuma",
+      "model": "openai_codex",
+      "date": "2026-12-10T04:06:12.000+09:00",
+      "language": "Go",
+      "stars": 242
+    },
+    {
+      "sha": "db41607eab9e8ce150a6d80a927de8fb26417b1a",
+      "repo": "zcash/zips",
+      "model": "openai_codex",
+      "date": "2026-12-09T16:05:48.000-03:00",
+      "language": "TeX",
+      "stars": 318
+    },
+    {
+      "sha": "8850baf937caac3328b1b1f098e04984887051b8",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-10T04:04:04.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "01c70fbc52bdd29058aee2122e94a0c786a1a425",
+      "repo": "zcash/zips",
+      "model": "openai_codex",
+      "date": "2026-12-09T15:59:51.000-03:00",
+      "language": "TeX",
+      "stars": 318
+    },
+    {
+      "sha": "2d9344e232882a30fd76ce86372f47aeeb02f8cf",
+      "repo": "Yharnam-Hunters/Paleblood",
+      "model": "openai_codex",
+      "date": "2026-12-09T19:59:42.000+01:00",
+      "language": "Python",
+      "stars": 241
+    },
+    {
+      "sha": "328fd0e619ff1855263ee5c44a02f818eb4ccf32",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-10T03:58:16.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "57030f3e273d6e93c1fcc827e628e76cdd6d9bbb",
+      "repo": "apache/camel-website",
+      "model": "openai_codex",
+      "date": "2026-12-09T19:57:46.000+01:00",
+      "language": "JavaScript",
+      "stars": 79
+    },
+    {
+      "sha": "706bd621b3f73e59da15c1a286dca61551863d74",
+      "repo": "thedotmack/claude-mem",
+      "model": "openai_codex",
+      "date": "2026-12-09T10:51:07.000-08:00",
+      "language": "TypeScript",
+      "stars": 122494
+    },
+    {
+      "sha": "365fc2d3ec8abeff54ad77adff777dbe8b1b01ab",
+      "repo": "dolthub/doltlite",
+      "model": "openai_codex",
+      "date": "2026-12-09T10:50:05.000-08:00",
+      "language": "C",
+      "stars": 362
+    },
+    {
+      "sha": "f6d9edf4ac8b85068128caa719bf2997a4bac3ea",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-10T03:44:50.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "e0732e3dec92791ade0f6d232c89357b40f39475",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-10T03:37:22.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "6ac12cca8a211c96e756dce6c625e2ca1d0d0de3",
+      "repo": "flutter/website",
+      "model": "gemini",
+      "date": "2026-12-09T15:33:07.000-08:00",
+      "language": "Dart",
+      "stars": 3148
+    },
+    {
+      "sha": "f67ea90207ca45f282d22d1c5a707e1ecddedf88",
+      "repo": "googleapis/google-cloud-python",
+      "model": "gemini",
+      "date": "2026-12-09T13:30:37.000-08:00",
+      "language": "Python",
+      "stars": 5428
+    },
+    {
+      "sha": "e8e7cc52ef377ec8e3fe2a40ec6509059ae79735",
+      "repo": "flutter/flutter",
+      "model": "gemini",
+      "date": "2026-12-09T21:16:12.000Z",
+      "language": "Dart",
+      "stars": 181640
+    },
+    {
+      "sha": "f85184103930afef63b4489a6ac3fd3b192020ae",
+      "repo": "unicode-org/icu4x",
+      "model": "gemini",
+      "date": "2026-12-09T13:08:55.000-08:00",
+      "language": "Rust",
+      "stars": 1887
+    },
+    {
+      "sha": "a6c7ab9880367021cfad40d592f221ebe4eaccb4",
+      "repo": "flutter/packages",
+      "model": "gemini",
+      "date": "2026-12-09T20:19:43.000Z",
+      "language": "Dart",
+      "stars": 5354
+    },
+    {
+      "sha": "f7821d4f8ceace1f72e0d0bbe9d6c6ec12fbd2f0",
+      "repo": "flutter/packages",
+      "model": "gemini",
+      "date": "2026-12-09T20:17:53.000Z",
+      "language": "Dart",
+      "stars": 5354
+    },
+    {
+      "sha": "38bf8b1eb124401bfb66c01c797882d47778e74a",
+      "repo": "PrimeTimerer/Project-Grand-Tourer-Advanced",
+      "model": "gemini",
+      "date": "2026-12-10T03:30:10.000+09:00",
+      "language": "C",
+      "stars": 114
+    },
+    {
+      "sha": "ce3d20ddfdccc66f71c16c436c0b8bdd88ca1b28",
+      "repo": "unicode-org/icu4x",
+      "model": "gemini",
+      "date": "2026-12-09T10:26:08.000-08:00",
+      "language": "Rust",
+      "stars": 1887
+    },
+    {
+      "sha": "bee276322fe3fb23d6b8a9b991ef5a9eb9b3d749",
+      "repo": "flutter/website",
+      "model": "gemini",
+      "date": "2026-12-09T12:14:12.000-06:00",
+      "language": "Dart",
+      "stars": 3148
+    },
+    {
+      "sha": "a8f792ae628c642ac7c140c4b62f4a98899cdfdb",
+      "repo": "GoogleCloudPlatform/terraform-google-enterprise-application",
+      "model": "gemini",
+      "date": "2026-12-09T09:55:09.000-08:00",
+      "language": "templ",
+      "stars": 81
+    },
+    {
+      "sha": "01069ccf83d3c5203e2ab1ea6b419afd5be3ce5c",
+      "repo": "flutter/flutter",
+      "model": "gemini",
+      "date": "2026-12-09T17:48:58.000Z",
+      "language": "Dart",
+      "stars": 181640
+    },
+    {
+      "sha": "9b3320a151381f196c058eb3aa649b3904f74b06",
+      "repo": "flutter/flutter",
+      "model": "gemini",
+      "date": "2026-12-09T17:47:24.000Z",
+      "language": "Dart",
+      "stars": 181640
+    },
+    {
+      "sha": "2bcd71883248e906fff73a78112f418e80ace888",
+      "repo": "vllm-project/aibrix",
+      "model": "gemini",
+      "date": "2026-12-10T01:04:04.000+08:00",
+      "language": "Go",
+      "stars": 5242
+    },
+    {
+      "sha": "7400a06bea29292d151a30c71033252a101920ba",
+      "repo": "flutter/flutter",
+      "model": "gemini",
+      "date": "2026-12-09T16:27:58.000Z",
+      "language": "Dart",
+      "stars": 181640
+    },
+    {
+      "sha": "2833061e9f0fb046e4f1e8c50c94725ca7fc5161",
+      "repo": "gluztm/dsh-chief",
+      "model": "gemini",
+      "date": "2026-12-09T22:47:48.000+08:00",
+      "language": "JavaScript",
+      "stars": 165
+    },
+    {
+      "sha": "a5b597fdbdf1ec1da81b1f7e2a265725af3c6013",
+      "repo": "gluztm/dsh-chief",
+      "model": "gemini",
+      "date": "2026-12-09T22:03:39.000+08:00",
+      "language": "JavaScript",
+      "stars": 165
+    },
+    {
+      "sha": "2b443c2c861110710ced69197e1c7cdda7e06849",
+      "repo": "gluztm/dsh-chief",
+      "model": "gemini",
+      "date": "2026-12-09T21:44:39.000+08:00",
+      "language": "JavaScript",
+      "stars": 165
+    },
+    {
+      "sha": "32893340b940e9b7e7c2d0b59a2ecc3352cc3b64",
+      "repo": "flutter/packages",
+      "model": "gemini",
+      "date": "2026-12-09T13:29:23.000Z",
+      "language": "Dart",
+      "stars": 5354
+    },
+    {
+      "sha": "f32f3174af6568df2d8e809068735d5e0be620f0",
+      "repo": "gluztm/dsh-chief",
+      "model": "gemini",
+      "date": "2026-12-09T20:54:43.000+08:00",
+      "language": "JavaScript",
+      "stars": 165
+    },
+    {
+      "sha": "81198fa3496c196f8223ea9976aaceebb8af836f",
+      "repo": "mxyhi/token_proxy",
+      "model": "gemini",
+      "date": "2026-12-09T20:35:18.000+08:00",
+      "language": "Go",
+      "stars": 95
+    },
+    {
+      "sha": "2284bb5ba074455f31e4a35d83cbeafa4e4f7241",
+      "repo": "gluztm/dsh-chief",
+      "model": "gemini",
+      "date": "2026-12-09T20:34:54.000+08:00",
+      "language": "JavaScript",
+      "stars": 165
+    },
+    {
+      "sha": "03e7e95f82fc48d4bcd4e8ca92d9d4d24dbd7798",
+      "repo": "gluztm/dsh-chief",
+      "model": "gemini",
+      "date": "2026-12-09T20:19:39.000+08:00",
+      "language": "JavaScript",
+      "stars": 165
+    },
+    {
+      "sha": "5451a3800a6756592db6771b35f5f186267bc8e0",
+      "repo": "google-gemini/cookbook",
+      "model": "gemini",
+      "date": "2026-12-09T17:22:07.000+05:30",
+      "language": "Jupyter Notebook",
+      "stars": 18188
+    },
+    {
+      "sha": "a34bacde91cefa33d4a8263418297d7bd78d8d90",
+      "repo": "gluztm/dsh-chief",
+      "model": "gemini",
+      "date": "2026-12-09T19:19:35.000+08:00",
+      "language": "JavaScript",
+      "stars": 165
+    },
+    {
+      "sha": "31fe2f4365ac2e5a9098e7bc4530a23f71b901a9",
+      "repo": "gluztm/dsh-chief",
+      "model": "gemini",
+      "date": "2026-12-09T14:09:13.000+08:00",
+      "language": "JavaScript",
+      "stars": 165
+    },
+    {
+      "sha": "d7202073d645314f592eeea106ac614fc8965e53",
+      "repo": "flutter/flutter",
+      "model": "gemini",
+      "date": "2026-12-09T05:44:10.000Z",
+      "language": "Dart",
+      "stars": 181640
+    },
+    {
+      "sha": "49fa01a2d05c5378afff842a4d9f3c5480b8f0c5",
+      "repo": "flutter/flutter",
+      "model": "gemini",
+      "date": "2026-12-09T05:39:06.000Z",
+      "language": "Dart",
+      "stars": 181640
+    },
+    {
+      "sha": "28bf015850063c69f1454b9b57c948dfea10399b",
+      "repo": "flutter/flutter",
+      "model": "gemini",
+      "date": "2026-12-09T05:37:08.000Z",
+      "language": "Dart",
+      "stars": 181640
+    },
+    {
+      "sha": "e75acded3b7aad1cb0bfed98303970b5e851d2fd",
+      "repo": "gluztm/dsh-chief",
+      "model": "gemini",
+      "date": "2026-12-09T13:22:41.000+08:00",
+      "language": "JavaScript",
+      "stars": 165
+    },
+    {
+      "sha": "8e99281f0690cf3f41ace25bb9640968a7de1936",
+      "repo": "gluztm/dsh-chief",
+      "model": "gemini",
+      "date": "2026-12-09T12:04:28.000+08:00",
+      "language": "JavaScript",
+      "stars": 165
+    },
+    {
+      "sha": "7ab8c07deaa2a6661b19ff1ed4cbf99fb4b5bc9b",
+      "repo": "PrimeTimerer/Project-Grand-Tourer-Advanced",
+      "model": "gemini",
+      "date": "2026-12-09T12:43:59.000+09:00",
+      "language": "C",
+      "stars": 114
+    },
+    {
+      "sha": "54e33db122a82b68f2b032e005e6aac13d0d7105",
+      "repo": "PrimeTimerer/Project-Grand-Tourer-Advanced",
+      "model": "gemini",
+      "date": "2026-12-09T12:42:59.000+09:00",
+      "language": "C",
+      "stars": 114
+    },
+    {
+      "sha": "b393b3d8342313fcca03ddf742f79ae5ebaea055",
+      "repo": "flutter/flutter",
+      "model": "gemini",
+      "date": "2026-12-09T02:00:10.000Z",
+      "language": "Dart",
+      "stars": 181640
+    },
+    {
+      "sha": "f53c5e70f5824a989330723beda59e05b21e2633",
+      "repo": "magpie-community/plugins",
+      "model": "gemini",
+      "date": "2026-12-09T09:45:04.000+08:00",
+      "language": "JavaScript",
+      "stars": 448
+    },
+    {
+      "sha": "6141297ed7456cc48e001ac840e7afbaa9c37017",
+      "repo": "kuberay-project/kuberay",
+      "model": "gemini",
+      "date": "2026-12-08T17:13:28.000-08:00",
+      "language": "Go",
+      "stars": 2796
+    },
+    {
+      "sha": "5d8082818ba9b38d45520b1457ca8fb07ecd8f6a",
+      "repo": "PrimeTimerer/Project-Grand-Tourer-Advanced",
+      "model": "gemini",
+      "date": "2026-12-09T09:55:54.000+09:00",
+      "language": "C",
+      "stars": 114
+    },
+    {
+      "sha": "2047c40d4a7078732ee412b0809e7391013c15dc",
+      "repo": "flutter/flutter",
+      "model": "gemini",
+      "date": "2026-12-09T00:33:08.000Z",
+      "language": "Dart",
+      "stars": 181640
+    },
+    {
+      "sha": "67f67f3137286ab77aa875568cd2ec67ae21b5c7",
+      "repo": "flutter/flutter",
+      "model": "gemini",
+      "date": "2026-12-09T00:17:57.000Z",
+      "language": "Dart",
+      "stars": 181640
+    }
+  ],
+  "totals": {
+    "claude": 19,
+    "openai_codex": 115,
+    "gemini": 39
+  },
+  "repos_tracked": 60,
+  "repo_activity": {
+    "skulitom/Pixelbolt": {
+      "weekly_total": 23
+    },
+    "ldclabs/ic-panda": {
+      "weekly_total": 65
+    },
+    "Servosity/msp-skills": {
+      "weekly_total": 18
+    },
+    "thedotmack/claude-mem": {
+      "weekly_total": 233
+    },
+    "gluztm/dsh-chief": {
+      "weekly_total": 26
+    },
+    "wingedsheep/argentum-engine": {
+      "weekly_total": 359
+    },
+    "degenview/degenview": {
+      "weekly_total": 300
+    },
+    "kenn-io/kata": {
+      "weekly_total": 116
+    },
+    "zoonk/zoonk": {
+      "weekly_total": 128
+    },
+    "stripe/stripe-ios": {
+      "weekly_total": 23
+    },
+    "BrokkAi/mjolnir": {
+      "weekly_total": 5853
+    },
+    "block/buzz-app": {
+      "weekly_total": 291
+    },
+    "flutter/website": {
+      "weekly_total": 33
+    },
+    "domios-dev/domios": {
+      "weekly_total": 878
+    },
+    "ChristopherVR/ooxml": {
+      "weekly_total": 1761
+    },
+    "Imbad0202/academic-research-skills": {
+      "weekly_total": 12
+    },
+    "breez/spark-sdk": {
+      "weekly_total": 89
+    },
+    "flutter/packages": {
+      "weekly_total": 37
+    },
+    "TIMISONG-dev/kernel_xiaomi_sm8250": {
+      "weekly_total": 0
+    },
+    "letta-ai/letta-code": {
+      "weekly_total": 69
+    },
+    "unicode-org/icu4x": {
+      "weekly_total": 14
+    },
+    "XKNX/xknx-editor": {
+      "weekly_total": 48
+    },
+    "magpie-community/plugins": {
+      "weekly_total": 191
+    },
+    "googleapis/google-cloud-python": {
+      "weekly_total": 62
+    },
+    "Speicherstadt/haben": {
+      "weekly_total": 184
+    },
+    "hajimehoshi/ekuma": {
+      "weekly_total": 297
+    },
+    "edmozley/freeitsm": {
+      "weekly_total": 127
+    },
+    "ubugeeei-prod/vize": {
+      "weekly_total": 1159
+    },
+    "stripe/stripe-cli": {
+      "weekly_total": 7
+    },
+    "LernerLab/GuPPy": {
+      "weekly_total": 16
+    },
+    "vllm-project/aibrix": {
+      "weekly_total": 40
+    },
+    "mxyhi/token_proxy": {
+      "weekly_total": 778
+    },
+    "tangency-labs/solidcraft": {
+      "weekly_total": 10807
+    },
+    "kenn-io/roborev": {
+      "weekly_total": 62
+    },
+    "GoogleCloudPlatform/terraform-google-enterprise-application": {
+      "weekly_total": 2
+    },
+    "yukiyokotani/office-open-xml-viewer": {
+      "weekly_total": 213
+    },
+    "readest/readest": {
+      "weekly_total": 144
+    },
+    "Yharnam-Hunters/Paleblood": {
+      "weekly_total": 0
+    },
+    "airbnb/viaduct": {
+      "weekly_total": 18
+    },
+    "adam0307a/freemux": {
+      "weekly_total": 95
+    },
+    "gianlucamazza/xllama": {
+      "weekly_total": 51
+    },
+    "kuberay-project/kuberay": {
+      "weekly_total": 6
+    },
+    "PolicyEngine/policyengine-us": {
+      "weekly_total": 574
+    },
+    "PcmHammer/PcmHammer": {
+      "weekly_total": 20
+    },
+    "hazemdawahi/fewer": {
+      "weekly_total": 216
+    },
+    "civitai/civitai": {
+      "weekly_total": 732
+    },
+    "google-gemini/cookbook": {
+      "weekly_total": 15
+    },
+    "flutter/flutter": {
+      "weekly_total": 162
+    },
+    "omacom/omarchy": {
+      "weekly_total": 66
+    },
+    "dormancygrace/NanoKVM-OS": {
+      "weekly_total": 162
+    },
+    "PrimeTimerer/Project-Grand-Tourer-Advanced": {
+      "weekly_total": 22
+    },
+    "zcash/zips": {
+      "weekly_total": 85
+    },
+    "cybersemics/em": {
+      "weekly_total": 15
+    },
+    "jupyter-xeus/xeus-r": {
+      "weekly_total": 153
+    },
+    "mpereira/macbook-playbook": {
+      "weekly_total": 5
+    },
+    "dolthub/doltlite": {
+      "weekly_total": 138
+    },
+    "nim-lang/Nim": {
+      "weekly_total": 86
+    },
+    "zcash/librustzcash": {
+      "weekly_total": 151
+    },
+    "erp-mafia/accounted": {
+      "weekly_total": 333
+    }
+  }
+}
