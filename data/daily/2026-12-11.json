@@ -1,0 +1,1473 @@
+{
+  "date": "2026-12-11",
+  "commits": [
+    {
+      "sha": "b2afe2bb58624f0692201c43e3a63ecd2fd42ebb",
+      "repo": "xantiagoma/drizzle-cursor",
+      "model": "claude",
+      "date": "2026-12-11T18:59:58.000-05:00",
+      "language": "TypeScript",
+      "stars": 51
+    },
+    {
+      "sha": "e5b3e50b9492fd39e3ff4b398ecbb8441b05593d",
+      "repo": "Laeresh/CSVM",
+      "model": "claude",
+      "date": "2026-12-12T00:59:57.000+01:00",
+      "language": "C#",
+      "stars": 65
+    },
+    {
+      "sha": "45a85c978d61758c5f0e58fe34a7beafa0670141",
+      "repo": "DiamondBond/q2-pod",
+      "model": "claude",
+      "date": "2026-12-12T05:29:55.000+05:30",
+      "language": "Python",
+      "stars": 291
+    },
+    {
+      "sha": "d14fe70e61de1174dc4ba23b792c80a4f2f27cb5",
+      "repo": "sheprd-labs/sheprd",
+      "model": "claude",
+      "date": "2026-12-11T15:59:55.000-08:00",
+      "language": "Rust",
+      "stars": 2432
+    },
+    {
+      "sha": "d9cc1b439779da46afa0631a0186473efe151545",
+      "repo": "groonga/groonga",
+      "model": "claude",
+      "date": "2026-12-12T08:59:55.000+09:00",
+      "language": "C",
+      "stars": 864
+    },
+    {
+      "sha": "81d6aaf127c086cf2dd296f836843ff1ea08b16a",
+      "repo": "arwidcool/BetterSPICE",
+      "model": "claude",
+      "date": "2026-12-12T01:59:47.000+02:00",
+      "language": "Rust",
+      "stars": 654
+    },
+    {
+      "sha": "b39c058eea5164587c7b5d70fbaacc8da617a4c5",
+      "repo": "lefttosolve2/open-math-agents",
+      "model": "claude",
+      "date": "2026-12-11T18:59:46.000-05:00",
+      "language": "Lean",
+      "stars": 373
+    },
+    {
+      "sha": "7d0c7a1a25d6f978593bc895454bca7b3513504d",
+      "repo": "spytheeuclidean-a11y/knoxmap",
+      "model": "claude",
+      "date": "2026-12-11T18:59:45.000-05:00",
+      "language": "Python",
+      "stars": 425
+    },
+    {
+      "sha": "abb2cb321b60cae33edf26853b10eeddc49dceac",
+      "repo": "GumTreeDiff/gumtree",
+      "model": "claude",
+      "date": "2026-12-12T00:59:41.000+01:00",
+      "language": "Java",
+      "stars": 1341
+    },
+    {
+      "sha": "fb056623845e5c596888ae748f5081d8dba183a9",
+      "repo": "lefttosolve2/open-math-agents",
+      "model": "claude",
+      "date": "2026-12-11T18:59:35.000-05:00",
+      "language": "Lean",
+      "stars": 373
+    },
+    {
+      "sha": "db03419610a5943ea45020fec5604ec8257d8ab6",
+      "repo": "cucumberswift/CucumberSwift",
+      "model": "claude",
+      "date": "2026-12-11T23:59:31.000Z",
+      "language": "Swift",
+      "stars": 108
+    },
+    {
+      "sha": "a735385d24289781e4384f3f5a13897b86ed06ec",
+      "repo": "joselado/pyqula",
+      "model": "claude",
+      "date": "2026-12-12T01:59:28.000+02:00",
+      "language": "Jupyter Notebook",
+      "stars": 147
+    },
+    {
+      "sha": "a5b51b136d1cee4eb0e91010065b0fef071ae163",
+      "repo": "NIGos/dcs-control",
+      "model": "claude",
+      "date": "2026-12-12T00:59:28.000+01:00",
+      "language": "C++",
+      "stars": 81
+    },
+    {
+      "sha": "56440283a56b3f008f78180a8d8f6f2231c18c3f",
+      "repo": "abrignoni/iLEAPP",
+      "model": "claude",
+      "date": "2026-12-11T18:59:27.000-05:00",
+      "language": "Python",
+      "stars": 1497
+    },
+    {
+      "sha": "649a2f49328cbb9f1f3f60a9118d32bde77b5d9c",
+      "repo": "obs-rust/obs-studio",
+      "model": "claude",
+      "date": "2026-12-11T23:59:23.000Z",
+      "language": "Rust",
+      "stars": 298
+    },
+    {
+      "sha": "4c5375a4d524bda6765ea72ffbe53cf1054ab40c",
+      "repo": "lefttosolve2/open-math-agents",
+      "model": "claude",
+      "date": "2026-12-11T18:59:21.000-05:00",
+      "language": "Lean",
+      "stars": 373
+    },
+    {
+      "sha": "58d0ac2b76ee1570879ef0869152e0adad95b807",
+      "repo": "BrokkAi/mjolnir",
+      "model": "claude",
+      "date": "2026-12-11T17:59:20.000-06:00",
+      "language": "Go",
+      "stars": 141
+    },
+    {
+      "sha": "3330bc62942db932aaee6b325dd37390618affc9",
+      "repo": "Open-BFME/BFME2-Rebuild",
+      "model": "claude",
+      "date": "2026-12-11T18:59:16.000-05:00",
+      "language": "C++",
+      "stars": 51
+    },
+    {
+      "sha": "6e7acfb1f60fdc61498bbbffc7b6f99447fbadf6",
+      "repo": "inaturalist/iNaturalistReactNative",
+      "model": "claude",
+      "date": "2026-12-12T00:59:16.000+01:00",
+      "language": "Fluent",
+      "stars": 134
+    },
+    {
+      "sha": "88c09888c251a4559e332c628bd3e8c60e6658c3",
+      "repo": "flickrz/aevum-rts",
+      "model": "claude",
+      "date": "2026-12-12T02:59:16.000+03:00",
+      "language": "JavaScript",
+      "stars": 62
+    },
+    {
+      "sha": "b5d48554020a34ccd75b2f0595a867d59e9e32dd",
+      "repo": "boraiks/circuitplan.com",
+      "model": "claude",
+      "date": "2026-12-12T02:59:13.000+03:00",
+      "language": "TypeScript",
+      "stars": 272
+    },
+    {
+      "sha": "fd325ca4a4ed1217ef8ce51327f6ae91ed4c867f",
+      "repo": "lefttosolve2/open-math-agents",
+      "model": "claude",
+      "date": "2026-12-11T23:59:09.000Z",
+      "language": "Lean",
+      "stars": 373
+    },
+    {
+      "sha": "ec5ada57199d578655d4ff8c8cbebddc83cc1fdc",
+      "repo": "lefttosolve2/open-math-agents",
+      "model": "claude",
+      "date": "2026-12-11T18:59:09.000-05:00",
+      "language": "Lean",
+      "stars": 373
+    },
+    {
+      "sha": "bd3241eb7661132655d2edba6b718af123a54aaa",
+      "repo": "spec-kitty/spec-kitty",
+      "model": "claude",
+      "date": "2026-12-12T00:59:07.000+01:00",
+      "language": "Python",
+      "stars": 1775
+    },
+    {
+      "sha": "d1c1ed2e124c82ff5e28e08f6e3713393fa18b46",
+      "repo": "spec-kitty/spec-kitty",
+      "model": "claude",
+      "date": "2026-12-12T00:59:07.000+01:00",
+      "language": "Python",
+      "stars": 1775
+    },
+    {
+      "sha": "7dc7bcd1c19fc601cc9bf595941f5d0acf3f7d4b",
+      "repo": "mwmbl/mwmbl",
+      "model": "claude",
+      "date": "2026-12-11T23:59:07.000Z",
+      "language": "Python",
+      "stars": 1913
+    },
+    {
+      "sha": "02534e79e68d4a03fb792f6fb1a7b7eab3e033dd",
+      "repo": "NIGos/dcs-control",
+      "model": "claude",
+      "date": "2026-12-12T00:59:00.000+01:00",
+      "language": "C++",
+      "stars": 81
+    },
+    {
+      "sha": "edc5db19a42ed6b8151c4847598ee25ed856efdc",
+      "repo": "lefttosolve2/open-math-agents",
+      "model": "claude",
+      "date": "2026-12-11T18:58:58.000-05:00",
+      "language": "Lean",
+      "stars": 373
+    },
+    {
+      "sha": "2142a8508418c7599cc7be6a0f985896f2e68bbc",
+      "repo": "apmantza/pi-lens",
+      "model": "openai_codex",
+      "date": "2026-12-12T01:59:37.000+02:00",
+      "language": "TypeScript",
+      "stars": 556
+    },
+    {
+      "sha": "88e1741843932a255794f62f71310fd3ad2ef16c",
+      "repo": "cybersemics/em",
+      "model": "openai_codex",
+      "date": "2026-12-11T15:51:50.000-08:00",
+      "language": "TypeScript",
+      "stars": 359
+    },
+    {
+      "sha": "f5da41c9dd4cfd4bb1d5a95617000d8439d59b6d",
+      "repo": "XKNX/xknx-editor",
+      "model": "openai_codex",
+      "date": "2026-12-12T00:51:13.000+01:00",
+      "language": "Python",
+      "stars": 102
+    },
+    {
+      "sha": "aa51be62b3ad7435989f1035234987267c77f4a1",
+      "repo": "zoonk/zoonk",
+      "model": "openai_codex",
+      "date": "2026-12-11T20:46:59.000-03:00",
+      "language": "TypeScript",
+      "stars": 158
+    },
+    {
+      "sha": "cc6d5b803b1a7511f42c309a26f706bde2e7132b",
+      "repo": "RfidResearchGroup/proxmark3",
+      "model": "openai_codex",
+      "date": "2026-12-11T18:46:53.000-05:00",
+      "language": "C",
+      "stars": 6321
+    },
+    {
+      "sha": "5d872cafe5c5b0ab40b5a0d890dbddf4facb873d",
+      "repo": "RfidResearchGroup/proxmark3",
+      "model": "openai_codex",
+      "date": "2026-12-11T18:45:11.000-05:00",
+      "language": "C",
+      "stars": 6321
+    },
+    {
+      "sha": "f281c1d4ef07ea39e0ca7511b9d25c38a2a13148",
+      "repo": "cybersemics/em",
+      "model": "openai_codex",
+      "date": "2026-12-11T15:42:08.000-08:00",
+      "language": "TypeScript",
+      "stars": 359
+    },
+    {
+      "sha": "d325aa806b73b969110166ef1065526a83d54a4f",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-12T08:34:34.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "3c44c9c17a0d4eb295b3f442b08030b964ece11f",
+      "repo": "apmantza/pi-lens",
+      "model": "openai_codex",
+      "date": "2026-12-12T01:30:17.000+02:00",
+      "language": "TypeScript",
+      "stars": 556
+    },
+    {
+      "sha": "60b117f8547cd6640531811a2939aaa4ae255f5b",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-12T08:25:32.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "13cce0f45f6d19284901650e7eebe080b09f7228",
+      "repo": "apmantza/pi-lens",
+      "model": "openai_codex",
+      "date": "2026-12-12T01:23:53.000+02:00",
+      "language": "TypeScript",
+      "stars": 556
+    },
+    {
+      "sha": "d5997553e67596b8f2ca89d212ee3d581765d591",
+      "repo": "apmantza/pi-lens",
+      "model": "openai_codex",
+      "date": "2026-12-12T01:23:27.000+02:00",
+      "language": "TypeScript",
+      "stars": 556
+    },
+    {
+      "sha": "3749b91ff9b5eac60903ad24c0095d079c322dd7",
+      "repo": "Bino5150/lumina",
+      "model": "openai_codex",
+      "date": "2026-12-11T17:22:51.000-06:00",
+      "language": "Python",
+      "stars": 207
+    },
+    {
+      "sha": "f78a74ef1904bf3103393f6d68207238291ef42f",
+      "repo": "apmantza/pi-lens",
+      "model": "openai_codex",
+      "date": "2026-12-12T01:22:35.000+02:00",
+      "language": "TypeScript",
+      "stars": 556
+    },
+    {
+      "sha": "9f9e0915bf4d423fa26eb30cf3633cc0642ef471",
+      "repo": "DebugSwift/DebugSwift",
+      "model": "openai_codex",
+      "date": "2026-12-11T20:16:34.000-03:00",
+      "language": "Swift",
+      "stars": 2462
+    },
+    {
+      "sha": "d89c409c9e733de2e6075370eacd558c47f29656",
+      "repo": "eclipse-sumo/sumo",
+      "model": "openai_codex",
+      "date": "2026-12-12T00:15:52.000+01:00",
+      "language": "Python",
+      "stars": 4322
+    },
+    {
+      "sha": "24298a1df03ef6a7cfa3d0320299220d31d09fe2",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-12T08:15:12.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "e7c10d00515ed1412bf3c55b787c9318f13e1d0f",
+      "repo": "Yharnam-Hunters/Paleblood",
+      "model": "openai_codex",
+      "date": "2026-12-12T00:14:37.000+01:00",
+      "language": "Python",
+      "stars": 241
+    },
+    {
+      "sha": "3b4f75d211dece62df7cc6d8bed4185b7f777864",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-12T08:13:09.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "b9831ac629c7b5b8753c0229bb7ef24ca370cf0c",
+      "repo": "mas-bandwidth/serialize",
+      "model": "openai_codex",
+      "date": "2026-12-11T18:10:23.000-05:00",
+      "language": "C++",
+      "stars": 142
+    },
+    {
+      "sha": "5a579cb6299a5c3d8106d7bd38495d23649bbcbf",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-12T08:07:14.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "d030ebf099b9b5549ca79c3ca598f67254a79b5d",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-12T08:06:24.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "e4d3c5d61cacea0dbf063c0a44b8017a83be3ccd",
+      "repo": "PolicyEngine/policyengine-uk",
+      "model": "openai_codex",
+      "date": "2026-12-11T18:04:54.000-05:00",
+      "language": "Python",
+      "stars": 54
+    },
+    {
+      "sha": "70e7da77fee4a2c2860957f0bfe4cbda53f8ee1c",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-12T07:56:13.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "e75b63be64a9715e128655543d76db8c6e43201a",
+      "repo": "PolicyEngine/policyengine-uk",
+      "model": "openai_codex",
+      "date": "2026-12-11T17:51:31.000-05:00",
+      "language": "Python",
+      "stars": 54
+    },
+    {
+      "sha": "4ce2bef39b9539a822450efea52a81d37aef7f27",
+      "repo": "mas-bandwidth/schema",
+      "model": "openai_codex",
+      "date": "2026-12-11T17:42:02.000-05:00",
+      "language": "Go",
+      "stars": 54
+    },
+    {
+      "sha": "40828529066fc17f41bdce3dd0288b51fa1d04fe",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-12T07:37:33.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "e1f2c1a12c175d212982db2c5ccbacb962e23d79",
+      "repo": "zoonk/zoonk",
+      "model": "openai_codex",
+      "date": "2026-12-11T19:34:25.000-03:00",
+      "language": "TypeScript",
+      "stars": 158
+    },
+    {
+      "sha": "6f466fa7d75d4a5854defe9abc69a4c13929f871",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-12T07:30:18.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "972ea9cab9a22db1d7b885ee81f2b13dfdaac3bb",
+      "repo": "tangency-labs/pcbcraft",
+      "model": "openai_codex",
+      "date": "2026-12-11T16:27:21.000-06:00",
+      "language": "Rust",
+      "stars": 310
+    },
+    {
+      "sha": "8f41be5b189f33128165c30e884725bc3af0a305",
+      "repo": "tangency-labs/pcbcraft",
+      "model": "openai_codex",
+      "date": "2026-12-11T16:19:11.000-06:00",
+      "language": "Rust",
+      "stars": 310
+    },
+    {
+      "sha": "52805d910a11f57ccaa67479fddc5d329463f7be",
+      "repo": "zoonk/zoonk",
+      "model": "openai_codex",
+      "date": "2026-12-11T19:14:29.000-03:00",
+      "language": "TypeScript",
+      "stars": 158
+    },
+    {
+      "sha": "f3b555e19c8cff6e367efea59b8968b8985e2e65",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-12T07:13:29.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "932aba4f1742e413dedb4972ff2177f45140844a",
+      "repo": "tangency-labs/pcbcraft",
+      "model": "openai_codex",
+      "date": "2026-12-11T16:12:29.000-06:00",
+      "language": "Rust",
+      "stars": 310
+    },
+    {
+      "sha": "0f5c5750f2dd02ad8cc97e64f8e375c7c70d254f",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-12T07:11:41.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "2b2c1a6ba19e571b6db5560c4164caacff0467a3",
+      "repo": "AdaCore/learn",
+      "model": "openai_codex",
+      "date": "2026-12-11T23:07:19.000+01:00",
+      "language": "Ada",
+      "stars": 117
+    },
+    {
+      "sha": "a608e7b5df7b61e26df46b191d0b126d6b795608",
+      "repo": "AdaCore/learn",
+      "model": "openai_codex",
+      "date": "2026-12-11T23:07:12.000+01:00",
+      "language": "Ada",
+      "stars": 117
+    },
+    {
+      "sha": "fee5188286fcfae80b9c56c1b171fa098a02bdd3",
+      "repo": "AdaCore/learn",
+      "model": "openai_codex",
+      "date": "2026-12-11T23:06:57.000+01:00",
+      "language": "Ada",
+      "stars": 117
+    },
+    {
+      "sha": "9ec72c32a4a50973c10d84076cafdc38a2bcea57",
+      "repo": "AdaCore/learn",
+      "model": "openai_codex",
+      "date": "2026-12-11T23:06:40.000+01:00",
+      "language": "Ada",
+      "stars": 117
+    },
+    {
+      "sha": "350628874c4ed4e64076d5cc3a7aa1662143068a",
+      "repo": "AdaCore/learn",
+      "model": "openai_codex",
+      "date": "2026-12-11T23:06:18.000+01:00",
+      "language": "Ada",
+      "stars": 117
+    },
+    {
+      "sha": "d48147ed5749b3c4c4c00ecef148408dc1cdb9d2",
+      "repo": "block/buzz-app",
+      "model": "openai_codex",
+      "date": "2026-12-11T16:03:29.000-06:00",
+      "language": "TypeScript",
+      "stars": 346
+    },
+    {
+      "sha": "570c659354b0379a251459dbeb32b00201435041",
+      "repo": "kirklandsig/halo2-decompiled",
+      "model": "openai_codex",
+      "date": "2026-12-11T16:59:16.000-05:00",
+      "language": "C++",
+      "stars": 181
+    },
+    {
+      "sha": "c1af4f41964e8583913743b3a2f3c7100c7eabde",
+      "repo": "kirklandsig/halo2-decompiled",
+      "model": "openai_codex",
+      "date": "2026-12-11T16:59:15.000-05:00",
+      "language": "C++",
+      "stars": 181
+    },
+    {
+      "sha": "1852e126db2b8548428bcb6cf3c9693152c9b835",
+      "repo": "tangency-labs/solidcraft",
+      "model": "openai_codex",
+      "date": "2026-12-11T21:57:41.000Z",
+      "language": "Rust",
+      "stars": 21182
+    },
+    {
+      "sha": "af09fe98e09c526e259b0dbae7bc321163f65b2d",
+      "repo": "SciML/NonlinearSolve.jl",
+      "model": "openai_codex",
+      "date": "2026-12-12T00:43:48.000+03:00",
+      "language": "Julia",
+      "stars": 321
+    },
+    {
+      "sha": "b3b84a82ad2e65c35b35c91dff3a186d737d4763",
+      "repo": "AdaCore/learn",
+      "model": "openai_codex",
+      "date": "2026-12-11T22:42:47.000+01:00",
+      "language": "Ada",
+      "stars": 117
+    },
+    {
+      "sha": "c2cd71428a779206d30d401c8bd9d987d4c45948",
+      "repo": "stripe/stripe-cli",
+      "model": "openai_codex",
+      "date": "2026-12-11T21:39:40.000Z",
+      "language": "Go",
+      "stars": 2250
+    },
+    {
+      "sha": "baf3ea1a79af88b1606b2e7d4ab3a7a092bc9137",
+      "repo": "kenn-io/agentsview",
+      "model": "openai_codex",
+      "date": "2026-12-11T21:35:29.000Z",
+      "language": "Go",
+      "stars": 6696
+    },
+    {
+      "sha": "11547084341a62014e88b23702a7c44484e7f2cc",
+      "repo": "AdaCore/learn",
+      "model": "openai_codex",
+      "date": "2026-12-11T22:35:23.000+01:00",
+      "language": "Ada",
+      "stars": 117
+    },
+    {
+      "sha": "b97944193de1355e3d1ce898a0db19e610647458",
+      "repo": "AdaCore/learn",
+      "model": "openai_codex",
+      "date": "2026-12-11T22:35:13.000+01:00",
+      "language": "Ada",
+      "stars": 117
+    },
+    {
+      "sha": "4a6272d784120d4b4dc3bbdd4580c286d7c1a312",
+      "repo": "AdaCore/learn",
+      "model": "openai_codex",
+      "date": "2026-12-11T22:34:15.000+01:00",
+      "language": "Ada",
+      "stars": 117
+    },
+    {
+      "sha": "717ce1a9d499060da027d9d10379988751b8db0e",
+      "repo": "AdaCore/learn",
+      "model": "openai_codex",
+      "date": "2026-12-11T22:34:01.000+01:00",
+      "language": "Ada",
+      "stars": 117
+    },
+    {
+      "sha": "4ed321ca6c3034896db1212e4fc86195453a5e91",
+      "repo": "nya-owo/cloudy",
+      "model": "openai_codex",
+      "date": "2026-12-12T05:30:22.000+08:00",
+      "language": "Go",
+      "stars": 818
+    },
+    {
+      "sha": "6325c45335e9258bc69858f15023bc53459349be",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-12T06:28:56.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "0b52d5ed64c5b2c9aa1af6484d05cc4afea53669",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-12T06:28:44.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "e70feb0a7c5427c82384c34229b82efe960ef4df",
+      "repo": "uzairansaruzi/hermex",
+      "model": "openai_codex",
+      "date": "2026-12-11T16:24:17.000-05:00",
+      "language": "Swift",
+      "stars": 2207
+    },
+    {
+      "sha": "c32db5c7191a34520f76a3e618e005b2fe153063",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-12T06:23:50.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "0f389b9caa936316b9e25efe479680797cf3cb70",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-12T06:22:51.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "fff26e8ae9f8e659f7bd40fe3898d585eac84afb",
+      "repo": "SciML/OrdinaryDiffEq.jl",
+      "model": "openai_codex",
+      "date": "2026-12-12T00:16:32.000+03:00",
+      "language": "Julia",
+      "stars": 706
+    },
+    {
+      "sha": "b6633a7954fad8e9dde88f27e036958453294e98",
+      "repo": "letta-ai/letta-code",
+      "model": "openai_codex",
+      "date": "2026-12-11T21:06:06.000Z",
+      "language": "TypeScript",
+      "stars": 4007
+    },
+    {
+      "sha": "d9a44058861ab9155613be960cd5be09335fbdec",
+      "repo": "Rockbox/rockbox",
+      "model": "openai_codex",
+      "date": "2026-12-11T16:02:59.000-05:00",
+      "language": "C",
+      "stars": 787
+    },
+    {
+      "sha": "5cc616d4c0b9d7c77c0869a77cda6b7ed856056c",
+      "repo": "Yharnam-Hunters/Paleblood",
+      "model": "openai_codex",
+      "date": "2026-12-11T22:02:56.000+01:00",
+      "language": "Python",
+      "stars": 241
+    },
+    {
+      "sha": "7af3d6f19949a6441fb2088c3f372225f933a16f",
+      "repo": "zcash/librustzcash",
+      "model": "openai_codex",
+      "date": "2026-12-11T13:57:44.000-07:00",
+      "language": "Rust",
+      "stars": 416
+    },
+    {
+      "sha": "71dd8017e495f49c01483322fcad5af3a02aaa06",
+      "repo": "zcash/librustzcash",
+      "model": "openai_codex",
+      "date": "2026-12-11T13:57:44.000-07:00",
+      "language": "Rust",
+      "stars": 416
+    },
+    {
+      "sha": "a6c745d3799923a46024a3a913140d985ea280b1",
+      "repo": "Rockbox/rockbox",
+      "model": "openai_codex",
+      "date": "2026-12-11T15:53:19.000-05:00",
+      "language": "C",
+      "stars": 787
+    },
+    {
+      "sha": "9256f18ee002ca939c50462546071459a842959b",
+      "repo": "Rockbox/rockbox",
+      "model": "openai_codex",
+      "date": "2026-12-11T15:53:10.000-05:00",
+      "language": "C",
+      "stars": 787
+    },
+    {
+      "sha": "2cab96ec97b01a4054251d53c4c7f3a4d727e267",
+      "repo": "Rockbox/rockbox",
+      "model": "openai_codex",
+      "date": "2026-12-11T15:52:52.000-05:00",
+      "language": "C",
+      "stars": 787
+    },
+    {
+      "sha": "6c62c0784d4a2d64ead5f4d9331f8db7e12e1410",
+      "repo": "ddev/ddev",
+      "model": "openai_codex",
+      "date": "2026-12-11T13:50:38.000-07:00",
+      "language": "Go",
+      "stars": 3980
+    },
+    {
+      "sha": "38e1eff6e71a3371ede220a928d5e27a5450441a",
+      "repo": "PolicyEngine/policyengine-us",
+      "model": "openai_codex",
+      "date": "2026-12-11T15:49:42.000-05:00",
+      "language": "Python",
+      "stars": 184
+    },
+    {
+      "sha": "7c1d3e61e52f7ae4bdfd775d2c41c240dfffd2e0",
+      "repo": "nrwl/nx",
+      "model": "openai_codex",
+      "date": "2026-12-11T15:49:02.000-05:00",
+      "language": "TypeScript",
+      "stars": 29498
+    },
+    {
+      "sha": "b81f9c7565f6171fee2f285ef59b0f83cd30ea19",
+      "repo": "tangency-labs/pcbcraft",
+      "model": "openai_codex",
+      "date": "2026-12-11T14:45:59.000-06:00",
+      "language": "Rust",
+      "stars": 310
+    },
+    {
+      "sha": "3b871ff6cf8a4d28ffb14bddb1d77de4fbf499f5",
+      "repo": "tangency-labs/pcbcraft",
+      "model": "openai_codex",
+      "date": "2026-12-11T14:42:36.000-06:00",
+      "language": "Rust",
+      "stars": 310
+    },
+    {
+      "sha": "accfcf7b902194e0159a5bc18c1f5d3922574f3a",
+      "repo": "ubugeeei-prod/vize",
+      "model": "openai_codex",
+      "date": "2026-12-12T05:42:04.000+09:00",
+      "language": "Rust",
+      "stars": 961
+    },
+    {
+      "sha": "b0e70210377bb0cd24c885bfe9fd60aa14e290d3",
+      "repo": "flutter/flutter",
+      "model": "gemini",
+      "date": "2026-12-11T23:06:18.000Z",
+      "language": "Dart",
+      "stars": 181596
+    },
+    {
+      "sha": "680822901c4b7c47c7fe2d5c9a40d092860cfab0",
+      "repo": "flutter/flutter",
+      "model": "gemini",
+      "date": "2026-12-11T22:23:17.000Z",
+      "language": "Dart",
+      "stars": 181596
+    },
+    {
+      "sha": "35bf1bcf8bcc098d03bc60b614ec440961930575",
+      "repo": "flutter/flutter",
+      "model": "gemini",
+      "date": "2026-12-11T21:54:12.000Z",
+      "language": "Dart",
+      "stars": 181596
+    },
+    {
+      "sha": "5511aacf433c0c8e9d9ef1060f51de456a8a80d4",
+      "repo": "flutter/flutter",
+      "model": "gemini",
+      "date": "2026-12-11T21:45:05.000Z",
+      "language": "Dart",
+      "stars": 181596
+    },
+    {
+      "sha": "efca2a4ce1d43619114965a0ce90e65d25b99e36",
+      "repo": "flutter/flutter",
+      "model": "gemini",
+      "date": "2026-12-11T21:43:44.000Z",
+      "language": "Dart",
+      "stars": 181596
+    },
+    {
+      "sha": "7db81a1147bed7e00ae0b6911de9309134211310",
+      "repo": "flutter/flutter",
+      "model": "gemini",
+      "date": "2026-12-11T21:42:03.000Z",
+      "language": "Dart",
+      "stars": 181596
+    },
+    {
+      "sha": "d13d0999ad1b5434d257076721f19b4211dfa68e",
+      "repo": "flutter/flutter",
+      "model": "gemini",
+      "date": "2026-12-11T21:40:42.000Z",
+      "language": "Dart",
+      "stars": 181596
+    },
+    {
+      "sha": "a3228d731ecdf7337ea47844ab9128c2bb035bca",
+      "repo": "flutter/flutter",
+      "model": "gemini",
+      "date": "2026-12-11T21:39:19.000Z",
+      "language": "Dart",
+      "stars": 181596
+    },
+    {
+      "sha": "77774e56a6721a0dd9fc5387b77155e527345112",
+      "repo": "flutter/flutter",
+      "model": "gemini",
+      "date": "2026-12-11T21:39:19.000Z",
+      "language": "Dart",
+      "stars": 181596
+    },
+    {
+      "sha": "bd79a5cff121e8b0b7a1265f817c35054fd45b3f",
+      "repo": "flutter/flutter",
+      "model": "gemini",
+      "date": "2026-12-11T21:38:37.000Z",
+      "language": "Dart",
+      "stars": 181596
+    },
+    {
+      "sha": "1019544b940ef82c07c9880096fb9651af6d8a7a",
+      "repo": "flutter/flutter",
+      "model": "gemini",
+      "date": "2026-12-11T21:38:37.000Z",
+      "language": "Dart",
+      "stars": 181596
+    },
+    {
+      "sha": "cabf5fe42022cf1369823094275fd69285003149",
+      "repo": "flutter/flutter",
+      "model": "gemini",
+      "date": "2026-12-11T21:36:45.000Z",
+      "language": "Dart",
+      "stars": 181596
+    },
+    {
+      "sha": "7ee2501dfdbef65f53d94d053049d9026ad9d80e",
+      "repo": "flutter/flutter",
+      "model": "gemini",
+      "date": "2026-12-11T21:36:44.000Z",
+      "language": "Dart",
+      "stars": 181596
+    },
+    {
+      "sha": "7e93a19d318d6ecd3a7dfdfcf2f1c4b31af0350b",
+      "repo": "flutter/packages",
+      "model": "gemini",
+      "date": "2026-12-11T21:10:07.000Z",
+      "language": "Dart",
+      "stars": 5354
+    },
+    {
+      "sha": "50ab03c60289b4fa65f00cb9d3cc4b5fa1167b49",
+      "repo": "youtube/cobalt",
+      "model": "gemini",
+      "date": "2026-12-11T21:09:32.000Z",
+      "language": "Unknown",
+      "stars": 485
+    },
+    {
+      "sha": "fab0f68839657237854ac0c17bad26f5a432fa66",
+      "repo": "flutter/packages",
+      "model": "gemini",
+      "date": "2026-12-11T20:11:02.000Z",
+      "language": "Dart",
+      "stars": 5354
+    },
+    {
+      "sha": "5aa909aae6587e898cbcde5b703ed5ff35d8f492",
+      "repo": "awesome-dsh-plugin/awesome-dsh-plugin",
+      "model": "gemini",
+      "date": "2026-12-12T03:41:36.000+08:00",
+      "language": "JavaScript",
+      "stars": 26572
+    },
+    {
+      "sha": "23cd6134c1e0bf1d9a8363bb1761975ec9c483cb",
+      "repo": "moesnow/March7thAssistant",
+      "model": "gemini",
+      "date": "2026-12-12T03:32:44.000+08:00",
+      "language": "Python",
+      "stars": 13525
+    },
+    {
+      "sha": "e20126e9e2cfeb243f0549f162715af1bbc7b0fe",
+      "repo": "flutter/packages",
+      "model": "gemini",
+      "date": "2026-12-11T18:16:32.000Z",
+      "language": "Dart",
+      "stars": 5354
+    },
+    {
+      "sha": "e2d65f5b7c5ecded747680534aeca900d9dc3c81",
+      "repo": "flutter/packages",
+      "model": "gemini",
+      "date": "2026-12-11T17:54:52.000Z",
+      "language": "Dart",
+      "stars": 5354
+    },
+    {
+      "sha": "20d35992cec5f1b930e1d0ede8529998c7f29d47",
+      "repo": "flutter/flutter",
+      "model": "gemini",
+      "date": "2026-12-11T17:32:41.000Z",
+      "language": "Dart",
+      "stars": 181596
+    },
+    {
+      "sha": "61e8c462d53c77d8966b061018b3c795b8a17261",
+      "repo": "flutter/flutter",
+      "model": "gemini",
+      "date": "2026-12-11T15:43:31.000Z",
+      "language": "Dart",
+      "stars": 181596
+    },
+    {
+      "sha": "6bfd8e530d5b75491117aa5cbddb646860d6ee10",
+      "repo": "swc-project/swc-next",
+      "model": "gemini",
+      "date": "2026-12-11T15:31:08.000Z",
+      "language": "Rust",
+      "stars": 97
+    },
+    {
+      "sha": "8ae2f85d0209aa24ea3e7cae0fedd1d83cead012",
+      "repo": "finch-xu/GetCat",
+      "model": "gemini",
+      "date": "2026-12-11T23:25:26.000+08:00",
+      "language": "Rust",
+      "stars": 87
+    },
+    {
+      "sha": "98ff43c5e11f4d98f5a56c642669aeb0096d9cd2",
+      "repo": "swc-project/swc-next",
+      "model": "gemini",
+      "date": "2026-12-12T00:19:39.000+09:00",
+      "language": "Rust",
+      "stars": 97
+    },
+    {
+      "sha": "a1c50a247456009e7e7e63137bf22aa812d52b62",
+      "repo": "swc-project/swc-next",
+      "model": "gemini",
+      "date": "2026-12-12T00:19:30.000+09:00",
+      "language": "Rust",
+      "stars": 97
+    },
+    {
+      "sha": "0c5ab1601ef19a1bfe147bf548428a7bf2fdd6b6",
+      "repo": "swc-project/swc-next",
+      "model": "gemini",
+      "date": "2026-12-12T00:19:23.000+09:00",
+      "language": "Rust",
+      "stars": 97
+    },
+    {
+      "sha": "b79400a6a2b36b10af8585a37ec90b2bf0c63ef6",
+      "repo": "finch-xu/GetCat",
+      "model": "gemini",
+      "date": "2026-12-11T23:01:32.000+08:00",
+      "language": "Rust",
+      "stars": 87
+    },
+    {
+      "sha": "ca7c5599dc92d116ec7bf35e799315b97997807e",
+      "repo": "finch-xu/GetCat",
+      "model": "gemini",
+      "date": "2026-12-11T22:56:45.000+08:00",
+      "language": "Rust",
+      "stars": 87
+    },
+    {
+      "sha": "69747206b78b075ba693748db13c2339d9dafe0d",
+      "repo": "finch-xu/GetCat",
+      "model": "gemini",
+      "date": "2026-12-11T22:38:18.000+08:00",
+      "language": "Rust",
+      "stars": 87
+    },
+    {
+      "sha": "4a7209d57e4424c521082a2337cfec1cfa79d2d3",
+      "repo": "swc-project/swc-next",
+      "model": "gemini",
+      "date": "2026-12-11T23:37:55.000+09:00",
+      "language": "Rust",
+      "stars": 97
+    },
+    {
+      "sha": "e11a98b766c70fdda952f9fe0d99769520d52f87",
+      "repo": "finch-xu/GetCat",
+      "model": "gemini",
+      "date": "2026-12-11T22:26:09.000+08:00",
+      "language": "Rust",
+      "stars": 87
+    },
+    {
+      "sha": "a670a592c9dbc320e3af666d021918e491c309f3",
+      "repo": "finch-xu/GetCat",
+      "model": "gemini",
+      "date": "2026-12-11T21:45:49.000+08:00",
+      "language": "Rust",
+      "stars": 87
+    },
+    {
+      "sha": "8aaa166d99183b62e861d3326cd45aab6ecdd600",
+      "repo": "finch-xu/GetCat",
+      "model": "gemini",
+      "date": "2026-12-11T21:33:24.000+08:00",
+      "language": "Rust",
+      "stars": 87
+    },
+    {
+      "sha": "fc4506d371714669260629bc1732f72692ef8a5d",
+      "repo": "e2e-inc/e2e",
+      "model": "gemini",
+      "date": "2026-12-11T14:25:02.000+01:00",
+      "language": "TypeScript",
+      "stars": 15062
+    },
+    {
+      "sha": "b7574082da05968b1b12d6e5de6928d52ac8b249",
+      "repo": "finch-xu/GetCat",
+      "model": "gemini",
+      "date": "2026-12-11T20:49:47.000+08:00",
+      "language": "Rust",
+      "stars": 87
+    },
+    {
+      "sha": "918068138723f241f97cb0642bf8d1cbb530fbe0",
+      "repo": "finch-xu/GetCat",
+      "model": "gemini",
+      "date": "2026-12-11T20:40:08.000+08:00",
+      "language": "Rust",
+      "stars": 87
+    },
+    {
+      "sha": "7451f96f3427e4cea0f68c344bf3ee8d0b5b7480",
+      "repo": "finch-xu/GetCat",
+      "model": "gemini",
+      "date": "2026-12-11T20:22:28.000+08:00",
+      "language": "Rust",
+      "stars": 87
+    },
+    {
+      "sha": "6da423b958633b5fde328c661c3d9b54ab5550dd",
+      "repo": "swc-project/swc-next",
+      "model": "gemini",
+      "date": "2026-12-11T12:09:54.000Z",
+      "language": "Rust",
+      "stars": 97
+    },
+    {
+      "sha": "af44caee305ce5985e7f6ac5ad68c8001090e04f",
+      "repo": "swc-project/swc-next",
+      "model": "gemini",
+      "date": "2026-12-11T11:51:42.000Z",
+      "language": "Rust",
+      "stars": 97
+    },
+    {
+      "sha": "5f229aa8946924ee7d4b7126bed04c55225da13a",
+      "repo": "swc-project/swc-next",
+      "model": "gemini",
+      "date": "2026-12-11T11:39:24.000Z",
+      "language": "Rust",
+      "stars": 97
+    },
+    {
+      "sha": "d2f22c3865623982fac66af99f53a7b094f40ccb",
+      "repo": "swc-project/swc-next",
+      "model": "gemini",
+      "date": "2026-12-11T11:30:24.000Z",
+      "language": "Rust",
+      "stars": 97
+    },
+    {
+      "sha": "451c2dce00926e6be3c95cbf0b1779e0a0f97eb6",
+      "repo": "swc-project/swc-next",
+      "model": "gemini",
+      "date": "2026-12-11T11:19:53.000Z",
+      "language": "Rust",
+      "stars": 97
+    },
+    {
+      "sha": "1df16aee52b1f61d66e6abe260db974e6a8e9c52",
+      "repo": "redai-studio/Relax",
+      "model": "gemini",
+      "date": "2026-12-11T19:13:48.000+08:00",
+      "language": "Python",
+      "stars": 695
+    },
+    {
+      "sha": "c7a787a76e6824386a973acc53c6c9f9bc632f77",
+      "repo": "finch-xu/GetCat",
+      "model": "gemini",
+      "date": "2026-12-11T19:08:04.000+08:00",
+      "language": "Rust",
+      "stars": 87
+    },
+    {
+      "sha": "ee0d4887f69194e3782d87480bbd96bc2e3070c5",
+      "repo": "swc-project/swc-next",
+      "model": "gemini",
+      "date": "2026-12-11T20:07:10.000+09:00",
+      "language": "Rust",
+      "stars": 97
+    },
+    {
+      "sha": "98339f86881ed51fe4ba92cb074e08b231a68904",
+      "repo": "swc-project/swc-next",
+      "model": "gemini",
+      "date": "2026-12-11T20:06:47.000+09:00",
+      "language": "Rust",
+      "stars": 97
+    },
+    {
+      "sha": "3780f60ad5df169f79c25313e7ae27bc01ddf7cd",
+      "repo": "swc-project/swc-next",
+      "model": "gemini",
+      "date": "2026-12-11T19:42:16.000+09:00",
+      "language": "Rust",
+      "stars": 97
+    },
+    {
+      "sha": "9d353b1a8e871d6ddadfd720560cbf610dce9b09",
+      "repo": "swc-project/swc-next",
+      "model": "gemini",
+      "date": "2026-12-11T19:41:57.000+09:00",
+      "language": "Rust",
+      "stars": 97
+    },
+    {
+      "sha": "ce3b5534a456b7b3e685c9bf0bb5f38be11ca4b2",
+      "repo": "swc-project/swc-next",
+      "model": "gemini",
+      "date": "2026-12-11T19:39:45.000+09:00",
+      "language": "Rust",
+      "stars": 97
+    },
+    {
+      "sha": "ca5e73912fbfb19df1cef159a94174df64844da9",
+      "repo": "AbdoKnbGit/tau",
+      "model": "gemini",
+      "date": "2026-12-11T09:52:25.000Z",
+      "language": "TypeScript",
+      "stars": 437
+    },
+    {
+      "sha": "c1d97702bd1c6ca7c39c31339e18e8e7615ccf99",
+      "repo": "swc-project/swc-next",
+      "model": "gemini",
+      "date": "2026-12-11T08:31:35.000Z",
+      "language": "Rust",
+      "stars": 97
+    },
+    {
+      "sha": "58c60ad84aceb96c509d1311906392b37db2f0ea",
+      "repo": "swc-project/swc-next",
+      "model": "gemini",
+      "date": "2026-12-11T17:19:29.000+09:00",
+      "language": "Rust",
+      "stars": 97
+    },
+    {
+      "sha": "941dd3d99d6e7cb31c894719fba939b891fcf6b4",
+      "repo": "swc-project/swc-next",
+      "model": "gemini",
+      "date": "2026-12-11T16:53:54.000+09:00",
+      "language": "Rust",
+      "stars": 97
+    },
+    {
+      "sha": "d572eee1342831a7f57fd82a4c05322703029b8d",
+      "repo": "dart-lang/site-www",
+      "model": "gemini",
+      "date": "2026-12-10T21:49:34.000-06:00",
+      "language": "Dart",
+      "stars": 1058
+    },
+    {
+      "sha": "8f2ca5b100bb9c93482d79468df592ad0086075f",
+      "repo": "flutter/flutter",
+      "model": "gemini",
+      "date": "2026-12-11T01:38:10.000Z",
+      "language": "Dart",
+      "stars": 181596
+    },
+    {
+      "sha": "1cb92e087756151ae54f970593ec9749fb38cb37",
+      "repo": "flutter/flutter",
+      "model": "gemini",
+      "date": "2026-12-11T01:15:40.000Z",
+      "language": "Dart",
+      "stars": 181596
+    },
+    {
+      "sha": "5f8d3e6e9dcca6e6ba37bc3284c363d5d9c569e0",
+      "repo": "flutter/flutter",
+      "model": "gemini",
+      "date": "2026-12-11T01:05:06.000Z",
+      "language": "Dart",
+      "stars": 181596
+    },
+    {
+      "sha": "3ebca2a065333004698421eedf0cb453d2950ebb",
+      "repo": "flutter/flutter",
+      "model": "gemini",
+      "date": "2026-12-11T00:08:47.000Z",
+      "language": "Dart",
+      "stars": 181596
+    }
+  ],
+  "totals": {
+    "claude": 29,
+    "openai_codex": 73,
+    "gemini": 59
+  },
+  "repos_tracked": 62,
+  "repo_activity": {
+    "DiamondBond/q2-pod": {
+      "weekly_total": 239
+    },
+    "cucumberswift/CucumberSwift": {
+      "weekly_total": 8
+    },
+    "nrwl/nx": {
+      "weekly_total": 143
+    },
+    "block/buzz-app": {
+      "weekly_total": 364
+    },
+    "kenn-io/agentsview": {
+      "weekly_total": 174
+    },
+    "zoonk/zoonk": {
+      "weekly_total": 223
+    },
+    "boraiks/circuitplan.com": {
+      "weekly_total": 140
+    },
+    "groonga/groonga": {
+      "weekly_total": 71
+    },
+    "tangency-labs/solidcraft": {
+      "weekly_total": 14544
+    },
+    "cybersemics/em": {
+      "weekly_total": 66
+    },
+    "flickrz/aevum-rts": {
+      "weekly_total": 259
+    },
+    "kirklandsig/halo2-decompiled": {
+      "weekly_total": 5003
+    },
+    "flutter/flutter": {
+      "weekly_total": 255
+    },
+    "zcash/librustzcash": {
+      "weekly_total": 246
+    },
+    "joselado/pyqula": {
+      "weekly_total": 46
+    },
+    "SciML/OrdinaryDiffEq.jl": {
+      "weekly_total": 128
+    },
+    "dart-lang/site-www": {
+      "weekly_total": 14
+    },
+    "NIGos/dcs-control": {
+      "weekly_total": 346
+    },
+    "ubugeeei-prod/vize": {
+      "weekly_total": 1585
+    },
+    "ddev/ddev": {
+      "weekly_total": 39
+    },
+    "Yharnam-Hunters/Paleblood": {
+      "weekly_total": 5
+    },
+    "swc-project/swc-next": {
+      "weekly_total": 181
+    },
+    "apmantza/pi-lens": {
+      "weekly_total": 1453
+    },
+    "awesome-dsh-plugin/awesome-dsh-plugin": {
+      "weekly_total": 1336
+    },
+    "xantiagoma/drizzle-cursor": {
+      "weekly_total": 1
+    },
+    "GumTreeDiff/gumtree": {
+      "weekly_total": 82
+    },
+    "BrokkAi/mjolnir": {
+      "weekly_total": 7485
+    },
+    "PolicyEngine/policyengine-us": {
+      "weekly_total": 719
+    },
+    "flutter/packages": {
+      "weekly_total": 47
+    },
+    "tangency-labs/pcbcraft": {
+      "weekly_total": 1187
+    },
+    "redai-studio/Relax": {
+      "weekly_total": 57
+    },
+    "Rockbox/rockbox": {
+      "weekly_total": 48
+    },
+    "RfidResearchGroup/proxmark3": {
+      "weekly_total": 614
+    },
+    "SciML/NonlinearSolve.jl": {
+      "weekly_total": 9
+    },
+    "eclipse-sumo/sumo": {
+      "weekly_total": 260
+    },
+    "obs-rust/obs-studio": {
+      "weekly_total": 355
+    },
+    "DebugSwift/DebugSwift": {
+      "weekly_total": 10
+    },
+    "mas-bandwidth/serialize": {
+      "weekly_total": 3
+    },
+    "youtube/cobalt": {
+      "weekly_total": 62
+    },
+    "PolicyEngine/policyengine-uk": {
+      "weekly_total": 98
+    },
+    "abrignoni/iLEAPP": {
+      "weekly_total": 172
+    },
+    "lefttosolve2/open-math-agents": {
+      "weekly_total": 88170
+    },
+    "stripe/stripe-cli": {
+      "weekly_total": 14
+    },
+    "nya-owo/cloudy": {
+      "weekly_total": 132
+    },
+    "inaturalist/iNaturalistReactNative": {
+      "weekly_total": 55
+    },
+    "arwidcool/BetterSPICE": {
+      "weekly_total": 469
+    },
+    "spytheeuclidean-a11y/knoxmap": {
+      "weekly_total": 19
+    },
+    "mwmbl/mwmbl": {
+      "weekly_total": 39
+    },
+    "mas-bandwidth/schema": {
+      "weekly_total": 9
+    },
+    "AdaCore/learn": {
+      "weekly_total": 87
+    },
+    "finch-xu/GetCat": {
+      "weekly_total": 47
+    },
+    "AbdoKnbGit/tau": {
+      "weekly_total": 5
+    },
+    "Bino5150/lumina": {
+      "weekly_total": 13
+    },
+    "e2e-inc/e2e": {
+      "weekly_total": 177
+    },
+    "uzairansaruzi/hermex": {
+      "weekly_total": 35
+    },
+    "Open-BFME/BFME2-Rebuild": {
+      "weekly_total": 538
+    },
+    "XKNX/xknx-editor": {
+      "weekly_total": 52
+    },
+    "sheprd-labs/sheprd": {
+      "weekly_total": 1146
+    },
+    "spec-kitty/spec-kitty": {
+      "weekly_total": 263
+    },
+    "letta-ai/letta-code": {
+      "weekly_total": 85
+    }
+  }
+}
