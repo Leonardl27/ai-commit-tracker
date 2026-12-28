@@ -1,0 +1,925 @@
+{
+  "date": "2026-12-27",
+  "commits": [
+    {
+      "sha": "17e9f5833bc96967e9262dce220d872131672d09",
+      "repo": "x4rd4s/open1602",
+      "model": "claude",
+      "date": "2026-12-27T23:59:57.000Z",
+      "language": "C++",
+      "stars": 96
+    },
+    {
+      "sha": "bedc115228bb088aafa46df0e942b63e8705bb38",
+      "repo": "jotage0410/genealogia-brasil",
+      "model": "claude",
+      "date": "2026-12-27T20:59:55.000-03:00",
+      "language": "Python",
+      "stars": 198
+    },
+    {
+      "sha": "d1c8ecb7251fa19b57572918e135e54b0e464982",
+      "repo": "robocode-dev/tank-royale",
+      "model": "claude",
+      "date": "2026-12-28T00:59:53.000+01:00",
+      "language": "Kotlin",
+      "stars": 284
+    },
+    {
+      "sha": "1a868db0401c0fa693bc6982bda3f1e053b151eb",
+      "repo": "xLightsSequencer/xLights",
+      "model": "claude",
+      "date": "2026-12-27T18:59:52.000-05:00",
+      "language": "C++",
+      "stars": 778
+    },
+    {
+      "sha": "5a079916be956e0a2d8f79ba4820d2248a4c29f1",
+      "repo": "mweinbach/agent-coworker",
+      "model": "claude",
+      "date": "2026-12-27T23:59:52.000Z",
+      "language": "Rust",
+      "stars": 157
+    },
+    {
+      "sha": "ca7125af11e757fc2180e25be204d14a162ec441",
+      "repo": "climate-federation/legoESM",
+      "model": "claude",
+      "date": "2026-12-28T00:59:51.000+01:00",
+      "language": "Python",
+      "stars": 181
+    },
+    {
+      "sha": "b69422c1e1d838a57443fb67ff01116fd9493428",
+      "repo": "LanternOps/breeze",
+      "model": "claude",
+      "date": "2026-12-27T23:59:51.000Z",
+      "language": "TypeScript",
+      "stars": 220
+    },
+    {
+      "sha": "4ca8d7b32b43a999162e3a57f4b860322baef9d0",
+      "repo": "jotage0410/genealogia-brasil",
+      "model": "claude",
+      "date": "2026-12-27T20:59:50.000-03:00",
+      "language": "Python",
+      "stars": 198
+    },
+    {
+      "sha": "d511f7b09cc9dc475cf8ae546a57fee71159b1fe",
+      "repo": "OneUptime/oneuptime",
+      "model": "claude",
+      "date": "2026-12-27T23:59:48.000Z",
+      "language": "TypeScript",
+      "stars": 7926
+    },
+    {
+      "sha": "4e101ca20f4efed143b801a6eae6bb28849c1468",
+      "repo": "Mudcrab-Team/skyrim_decomp",
+      "model": "claude",
+      "date": "2026-12-28T00:59:47.000+01:00",
+      "language": "C++",
+      "stars": 116
+    },
+    {
+      "sha": "8822c1f37351d7c27d842589509eeed8f007dd39",
+      "repo": "jotage0410/genealogia-brasil",
+      "model": "claude",
+      "date": "2026-12-27T20:59:46.000-03:00",
+      "language": "Python",
+      "stars": 198
+    },
+    {
+      "sha": "1158051e2b85686ebcd500bae1fbccab4396d4af",
+      "repo": "ginlix-ai/LangAlpha",
+      "model": "claude",
+      "date": "2026-12-27T23:59:44.000Z",
+      "language": "Python",
+      "stars": 2451
+    },
+    {
+      "sha": "863ae9bbcb8e3244463663fc766e4928d688c48b",
+      "repo": "AIStoryBuilders/AIStoryBuilders",
+      "model": "claude",
+      "date": "2026-12-27T15:59:42.000-08:00",
+      "language": "C#",
+      "stars": 73
+    },
+    {
+      "sha": "a124c11ec34f6aa6dd0797716349f4456acba65a",
+      "repo": "darlinghq/darling",
+      "model": "claude",
+      "date": "2026-12-28T00:59:42.000+01:00",
+      "language": "Objective-C",
+      "stars": 14122
+    },
+    {
+      "sha": "17fc5987406ccd1cadbd8ce9be52fe68b7b2b69a",
+      "repo": "xLightsSequencer/xLights",
+      "model": "claude",
+      "date": "2026-12-27T18:59:41.000-05:00",
+      "language": "C++",
+      "stars": 778
+    },
+    {
+      "sha": "c417df5651dd8688f7d01553e8aed443e8cceef0",
+      "repo": "michaeldale/velocity9x",
+      "model": "claude",
+      "date": "2026-12-28T10:59:39.000+11:00",
+      "language": "C",
+      "stars": 159
+    },
+    {
+      "sha": "7bbe8a3abfe990da61970174ef0d6bf65e95f033",
+      "repo": "ErrorLSC/Polars.NET",
+      "model": "claude",
+      "date": "2026-12-28T08:59:37.000+09:00",
+      "language": "C#",
+      "stars": 189
+    },
+    {
+      "sha": "e99fab467256f38f19e1a1b344d534bdf90828f8",
+      "repo": "ErrorLSC/Polars.NET",
+      "model": "claude",
+      "date": "2026-12-28T08:59:37.000+09:00",
+      "language": "C#",
+      "stars": 189
+    },
+    {
+      "sha": "73fc4e2bd4cb1e4ccab93ed380de3aadf03df17c",
+      "repo": "OpenCommunityEdition/halo2",
+      "model": "claude",
+      "date": "2026-12-28T12:59:35.000+13:00",
+      "language": "C++",
+      "stars": 76
+    },
+    {
+      "sha": "8334df3b866a2d2d1b13f6c599a34862640230c5",
+      "repo": "OpenCommunityEdition/halo2",
+      "model": "claude",
+      "date": "2026-12-28T12:59:34.000+13:00",
+      "language": "C++",
+      "stars": 76
+    },
+    {
+      "sha": "3402a8d5189c68e7dd77bfbb3aaf5db4aa5942e6",
+      "repo": "OpenCommunityEdition/halo2",
+      "model": "claude",
+      "date": "2026-12-28T12:59:34.000+13:00",
+      "language": "C++",
+      "stars": 76
+    },
+    {
+      "sha": "97505f1980e6027a4c9f1d7c59f3a0f83256e01b",
+      "repo": "OpenCommunityEdition/halo2",
+      "model": "claude",
+      "date": "2026-12-28T12:59:33.000+13:00",
+      "language": "C++",
+      "stars": 76
+    },
+    {
+      "sha": "ba42900d8915ed5832bf8cbe4a2f757f9c7a1655",
+      "repo": "OpenCommunityEdition/halo2",
+      "model": "claude",
+      "date": "2026-12-28T12:59:32.000+13:00",
+      "language": "C++",
+      "stars": 76
+    },
+    {
+      "sha": "863e369105e3a8f7ed95755ab93ef5c92bf595ad",
+      "repo": "britchie4/Loupe",
+      "model": "claude",
+      "date": "2026-12-27T19:59:31.000-04:00",
+      "language": "Swift",
+      "stars": 142
+    },
+    {
+      "sha": "211a6e13e846dc4e2a8a40dc1d3aad6411f6baa7",
+      "repo": "xLightsSequencer/xLights",
+      "model": "claude",
+      "date": "2026-12-27T18:59:30.000-05:00",
+      "language": "C++",
+      "stars": 778
+    },
+    {
+      "sha": "e07402b01ee2a1e2efe99abf2ef37c5ec7dc2a5b",
+      "repo": "OneUptime/oneuptime",
+      "model": "claude",
+      "date": "2026-12-27T23:59:28.000Z",
+      "language": "TypeScript",
+      "stars": 7926
+    },
+    {
+      "sha": "44678d2388592d6e494f23dd419c72891f77b85c",
+      "repo": "visualboyadvance-m/visualboyadvance-m",
+      "model": "claude",
+      "date": "2026-12-27T23:59:26.000Z",
+      "language": "C++",
+      "stars": 3976
+    },
+    {
+      "sha": "fc36cfa55e2365c3acfc854c7c9a9fc370cc67b0",
+      "repo": "janwilmake/openpolsia",
+      "model": "claude",
+      "date": "2026-12-28T00:59:25.000+01:00",
+      "language": "TypeScript",
+      "stars": 65
+    },
+    {
+      "sha": "3e006f169981fb17bf771ba55dc864be97d32d52",
+      "repo": "sam-dumont/immich-memories",
+      "model": "claude",
+      "date": "2026-12-28T00:59:25.000+01:00",
+      "language": "Python",
+      "stars": 69
+    },
+    {
+      "sha": "6df7669bebdfd4574b81ad23756881bd00254736",
+      "repo": "zer0ducksgiven/Gran-Turismo-4-ReGPU",
+      "model": "claude",
+      "date": "2026-12-27T23:59:25.000Z",
+      "language": "C",
+      "stars": 88
+    },
+    {
+      "sha": "386ce0976c922abfe53a314070b6b7c8b31e16e6",
+      "repo": "OpenCommunityEdition/halo2",
+      "model": "claude",
+      "date": "2026-12-28T12:59:22.000+13:00",
+      "language": "C++",
+      "stars": 76
+    },
+    {
+      "sha": "aa41c9b7ff060efaf1a1bcedd499952fea899a09",
+      "repo": "ScriptedAlchemy/tracedecay",
+      "model": "openai_codex",
+      "date": "2026-12-27T15:55:52.000-08:00",
+      "language": "TypeScript",
+      "stars": 89
+    },
+    {
+      "sha": "b5228f23944eec04e7160d10e383b151638c5893",
+      "repo": "PolicyEngine/policyengine-us",
+      "model": "openai_codex",
+      "date": "2026-12-27T18:50:47.000-05:00",
+      "language": "Python",
+      "stars": 189
+    },
+    {
+      "sha": "55f0cd8c975a8d8324ebe18ed9c52860d3e70aef",
+      "repo": "avivsinai/agent-message-queue",
+      "model": "openai_codex",
+      "date": "2026-12-28T01:37:57.000+02:00",
+      "language": "Go",
+      "stars": 100
+    },
+    {
+      "sha": "caa116128d12ede93d9b747bd127054ddd150ca1",
+      "repo": "avivsinai/agent-message-queue",
+      "model": "openai_codex",
+      "date": "2026-12-28T01:37:53.000+02:00",
+      "language": "Go",
+      "stars": 100
+    },
+    {
+      "sha": "897b42153cbe85e6990a21ec40ff421564b3f7f6",
+      "repo": "ScriptedAlchemy/tracedecay",
+      "model": "openai_codex",
+      "date": "2026-12-27T15:37:27.000-08:00",
+      "language": "TypeScript",
+      "stars": 89
+    },
+    {
+      "sha": "0e0ca41e719fb15b3d4fc179fceafdc187ad2433",
+      "repo": "Cocoanetics/SwiftMCP",
+      "model": "openai_codex",
+      "date": "2026-12-28T00:36:30.000+01:00",
+      "language": "Swift",
+      "stars": 168
+    },
+    {
+      "sha": "7304615e42b1df53680051a6cd7be1b2136acc3b",
+      "repo": "Dittobyte/Recompia",
+      "model": "openai_codex",
+      "date": "2026-12-27T18:34:41.000-05:00",
+      "language": "C++",
+      "stars": 1392
+    },
+    {
+      "sha": "16100c158688182a09642cfb5ee1f885ba3b02b6",
+      "repo": "wingedsheep/argentum-engine",
+      "model": "openai_codex",
+      "date": "2026-12-28T00:33:38.000+01:00",
+      "language": "Kotlin",
+      "stars": 97
+    },
+    {
+      "sha": "c479734419c49158301a8fbc138214055c79b152",
+      "repo": "wingedsheep/argentum-engine",
+      "model": "openai_codex",
+      "date": "2026-12-28T00:33:10.000+01:00",
+      "language": "Kotlin",
+      "stars": 97
+    },
+    {
+      "sha": "10fd447db3afccc529653081da7219827521706d",
+      "repo": "wingedsheep/argentum-engine",
+      "model": "openai_codex",
+      "date": "2026-12-28T00:32:28.000+01:00",
+      "language": "Kotlin",
+      "stars": 97
+    },
+    {
+      "sha": "a17510ccfcc9717d7c4701e7b42e5804cc6daff3",
+      "repo": "wingedsheep/argentum-engine",
+      "model": "openai_codex",
+      "date": "2026-12-28T00:31:45.000+01:00",
+      "language": "Kotlin",
+      "stars": 97
+    },
+    {
+      "sha": "092afd677144cbb7eb071200ac0df84cf3cc72c7",
+      "repo": "ScriptedAlchemy/tracedecay",
+      "model": "openai_codex",
+      "date": "2026-12-27T15:31:39.000-08:00",
+      "language": "TypeScript",
+      "stars": 89
+    },
+    {
+      "sha": "77a7c8674af87258ab8d998a0aa733a35dfd1fa2",
+      "repo": "wingedsheep/argentum-engine",
+      "model": "openai_codex",
+      "date": "2026-12-28T00:31:33.000+01:00",
+      "language": "Kotlin",
+      "stars": 97
+    },
+    {
+      "sha": "43ea7e693eae1d0cb172cf40993c28bae0b97cbf",
+      "repo": "phase-rs/phase",
+      "model": "openai_codex",
+      "date": "2026-12-27T23:30:31.000Z",
+      "language": "Rust",
+      "stars": 379
+    },
+    {
+      "sha": "3c80f9356fe50fc44f5f5344c20fd599242d3d89",
+      "repo": "SciML/Sundials.jl",
+      "model": "openai_codex",
+      "date": "2026-12-27T22:22:34.000-01:00",
+      "language": "Julia",
+      "stars": 217
+    },
+    {
+      "sha": "83e3cb79d80b46d281c183e36d1b5612b969d45f",
+      "repo": "BasedHardware/omi",
+      "model": "openai_codex",
+      "date": "2026-12-27T18:18:59.000-05:00",
+      "language": "Python",
+      "stars": 14275
+    },
+    {
+      "sha": "b788c85df046252f2849b8d8463fda813abc9421",
+      "repo": "TimeWarpEngineering/timewarp-architecture",
+      "model": "openai_codex",
+      "date": "2026-12-28T06:13:25.000+07:00",
+      "language": "C#",
+      "stars": 55
+    },
+    {
+      "sha": "97ee980bd866199ba11dd5d48b935ce38c045a70",
+      "repo": "samcorcos/legatum",
+      "model": "openai_codex",
+      "date": "2026-12-27T15:12:32.000-08:00",
+      "language": "Rust",
+      "stars": 285
+    },
+    {
+      "sha": "e7e6637afde8a4392dc0d807c10e19043b5a8ad7",
+      "repo": "PolicyEngine/policyengine-us",
+      "model": "openai_codex",
+      "date": "2026-12-27T18:09:27.000-05:00",
+      "language": "Python",
+      "stars": 189
+    },
+    {
+      "sha": "b38241b4dbb8ece8a7753a6fdafd92deb141172b",
+      "repo": "ScriptedAlchemy/tracedecay",
+      "model": "openai_codex",
+      "date": "2026-12-27T15:06:48.000-08:00",
+      "language": "TypeScript",
+      "stars": 89
+    },
+    {
+      "sha": "55005b8a368a94ebf54a15f3759baf7ef428eb14",
+      "repo": "ombrine/ombrine",
+      "model": "openai_codex",
+      "date": "2026-12-28T00:05:46.000+01:00",
+      "language": "Go",
+      "stars": 142
+    },
+    {
+      "sha": "642ec7c8c38d72b084103f9b4148e6f54600384c",
+      "repo": "TimeWarpEngineering/timewarp-architecture",
+      "model": "openai_codex",
+      "date": "2026-12-28T06:05:10.000+07:00",
+      "language": "C#",
+      "stars": 55
+    },
+    {
+      "sha": "79113c1c3ccc337d8de43b348242e9265694fa48",
+      "repo": "domios-dev/domios",
+      "model": "openai_codex",
+      "date": "2026-12-27T23:04:11.000Z",
+      "language": "Rust",
+      "stars": 99
+    },
+    {
+      "sha": "641ae512c3f49e9f59499e07bb2540a92d4a6798",
+      "repo": "PolicyEngine/policyengine-us",
+      "model": "openai_codex",
+      "date": "2026-12-27T23:03:59.000Z",
+      "language": "Python",
+      "stars": 189
+    },
+    {
+      "sha": "dcc0adace2a8bc449643395cf54ff645bd3ac7d3",
+      "repo": "PolicyEngine/policyengine-us",
+      "model": "openai_codex",
+      "date": "2026-12-27T23:03:26.000Z",
+      "language": "Python",
+      "stars": 189
+    },
+    {
+      "sha": "91c768a30a3f3197fa00c1f792fb46da0e19797f",
+      "repo": "ombrine/ombrine",
+      "model": "openai_codex",
+      "date": "2026-12-28T00:01:56.000+01:00",
+      "language": "Go",
+      "stars": 142
+    },
+    {
+      "sha": "0bb6aa0a0f5d9d0f882d8b13379e20b3c6541377",
+      "repo": "TimeWarpEngineering/timewarp-nuru",
+      "model": "openai_codex",
+      "date": "2026-12-28T06:01:20.000+07:00",
+      "language": "C#",
+      "stars": 122
+    },
+    {
+      "sha": "74daeeca4cfcdf8b901458bd1b1221e6d41b9f8e",
+      "repo": "TimeWarpEngineering/timewarp-nuru",
+      "model": "openai_codex",
+      "date": "2026-12-28T05:58:12.000+07:00",
+      "language": "C#",
+      "stars": 122
+    },
+    {
+      "sha": "a06da98b6ff16ddf30d095ad6ed7096b01676cc7",
+      "repo": "ScriptedAlchemy/tracedecay",
+      "model": "openai_codex",
+      "date": "2026-12-27T14:57:26.000-08:00",
+      "language": "TypeScript",
+      "stars": 89
+    },
+    {
+      "sha": "dc793931754a29db16c3f39f2c25bf8eb034f805",
+      "repo": "PolicyEngine/policyengine-us",
+      "model": "openai_codex",
+      "date": "2026-12-27T22:56:52.000Z",
+      "language": "Python",
+      "stars": 189
+    },
+    {
+      "sha": "b7319448649e12aa9604eb2792a65157773b2ab2",
+      "repo": "Silo-Server/silo-server",
+      "model": "openai_codex",
+      "date": "2026-12-27T14:52:28.000-08:00",
+      "language": "Go",
+      "stars": 1603
+    },
+    {
+      "sha": "72c71c599c0f5ee4b11db8325da0ef8f2bd4751f",
+      "repo": "domios-dev/domios",
+      "model": "openai_codex",
+      "date": "2026-12-27T22:50:43.000Z",
+      "language": "Rust",
+      "stars": 99
+    },
+    {
+      "sha": "deba8427910bdf22382552256f2d05274bf0813f",
+      "repo": "tedix-hq/tedix",
+      "model": "openai_codex",
+      "date": "2026-12-27T23:50:41.000+01:00",
+      "language": "TypeScript",
+      "stars": 61
+    },
+    {
+      "sha": "d404898fe178cd3873e007cb0ff9fc63b20a7581",
+      "repo": "tedix-hq/tedix",
+      "model": "openai_codex",
+      "date": "2026-12-27T23:50:41.000+01:00",
+      "language": "TypeScript",
+      "stars": 61
+    },
+    {
+      "sha": "d4035aa33474528e95f1fdbbbdb29648bc74fdcf",
+      "repo": "domios-dev/domios",
+      "model": "openai_codex",
+      "date": "2026-12-27T22:49:41.000Z",
+      "language": "Rust",
+      "stars": 99
+    },
+    {
+      "sha": "f74bf7cb6e05b436a77c5ddd37dc3af24a528af2",
+      "repo": "frostwire/frostwire",
+      "model": "openai_codex",
+      "date": "2026-12-27T15:49:14.000-07:00",
+      "language": "Java",
+      "stars": 611
+    },
+    {
+      "sha": "0a4f78ab03d850d2b573b7540db253609ed2d79b",
+      "repo": "matz/spinel",
+      "model": "gemini",
+      "date": "2026-12-27T14:43:52.000-06:00",
+      "language": "C",
+      "stars": 2422
+    },
+    {
+      "sha": "d12987360b4d3f53b0c82f9781168e3896817f34",
+      "repo": "ucxn/Bili.Libre.Speed",
+      "model": "gemini",
+      "date": "2026-12-28T02:41:45.000+08:00",
+      "language": "Dart",
+      "stars": 110
+    },
+    {
+      "sha": "b6443cc5690dfbd6efb362c90779365805df8407",
+      "repo": "floor/material",
+      "model": "gemini",
+      "date": "2026-12-27T19:02:07.000+01:00",
+      "language": "TypeScript",
+      "stars": 61
+    },
+    {
+      "sha": "0c514e3211b079f44e5f1e507e74beab4844dcae",
+      "repo": "floor/material",
+      "model": "gemini",
+      "date": "2026-12-27T19:02:06.000+01:00",
+      "language": "TypeScript",
+      "stars": 61
+    },
+    {
+      "sha": "050126044717a94e296d8fe48fe1d1a32528132b",
+      "repo": "floor/material",
+      "model": "gemini",
+      "date": "2026-12-27T19:02:06.000+01:00",
+      "language": "TypeScript",
+      "stars": 61
+    },
+    {
+      "sha": "ca3f53c5f272e2a71f9acfab628ebc397fe52fe4",
+      "repo": "ucxn/Bili.Libre.Speed",
+      "model": "gemini",
+      "date": "2026-12-28T01:55:14.000+08:00",
+      "language": "Dart",
+      "stars": 110
+    },
+    {
+      "sha": "30d72b0fb19483d228ed0bb66376210f8a287684",
+      "repo": "ucxn/Bili.Libre.Speed",
+      "model": "gemini",
+      "date": "2026-12-28T01:03:13.000+08:00",
+      "language": "Dart",
+      "stars": 110
+    },
+    {
+      "sha": "e51596f110aa81b7c91877c2ba556f7ee756249b",
+      "repo": "eltavine/Duck-Detector-Refactoring",
+      "model": "gemini",
+      "date": "2026-12-27T23:53:23.000+08:00",
+      "language": "Kotlin",
+      "stars": 1524
+    },
+    {
+      "sha": "c9674518de010e1ca2138f2cc638ee1153dcf779",
+      "repo": "horizon-rust/horizon-mods",
+      "model": "gemini",
+      "date": "2026-12-27T13:55:01.000Z",
+      "language": "Rust",
+      "stars": 86
+    },
+    {
+      "sha": "b4f5dfdac7ea7c74fcc5fb90475e8261896f9a1c",
+      "repo": "Lahai-Roi/MDNote",
+      "model": "gemini",
+      "date": "2026-12-27T21:47:52.000+09:00",
+      "language": "C#",
+      "stars": 103
+    },
+    {
+      "sha": "7a71128b9cd8eccbb1c5ddf44f9d5646d4454693",
+      "repo": "ucxn/Bili.Libre.Speed",
+      "model": "gemini",
+      "date": "2026-12-27T18:56:33.000+08:00",
+      "language": "Dart",
+      "stars": 110
+    },
+    {
+      "sha": "f913fce97a8c08d5873907c4cb13497656011bd3",
+      "repo": "Timon2306/oxigram",
+      "model": "gemini",
+      "date": "2026-12-27T17:22:28.000+07:00",
+      "language": "Rust",
+      "stars": 102
+    },
+    {
+      "sha": "b909e25fb4d9a63499bb19b635d71aa57918a6e2",
+      "repo": "matz/spinel",
+      "model": "gemini",
+      "date": "2026-12-27T03:44:58.000-06:00",
+      "language": "C",
+      "stars": 2422
+    },
+    {
+      "sha": "4f3bb823199e3359d7826dbff543c6efb99839d1",
+      "repo": "gluztm/dsh-chief",
+      "model": "gemini",
+      "date": "2026-12-27T15:59:16.000+08:00",
+      "language": "JavaScript",
+      "stars": 229
+    },
+    {
+      "sha": "940fec8b230ef6ecd518a93cef5566cbbeb86b42",
+      "repo": "xiaoxuan19911030-commits/LocalMediaManager",
+      "model": "gemini",
+      "date": "2026-12-27T16:56:34.000+09:00",
+      "language": "C#",
+      "stars": 291
+    },
+    {
+      "sha": "9ac55509d60e731a2bf3f3126262dad48182be65",
+      "repo": "gluztm/dsh-chief",
+      "model": "gemini",
+      "date": "2026-12-27T15:34:27.000+08:00",
+      "language": "JavaScript",
+      "stars": 229
+    },
+    {
+      "sha": "d0fd2f0483ff05fa961d7016dcc971f0e4065689",
+      "repo": "gluztm/dsh-chief",
+      "model": "gemini",
+      "date": "2026-12-27T15:10:20.000+08:00",
+      "language": "JavaScript",
+      "stars": 229
+    },
+    {
+      "sha": "f859d3410430442b7015f6eabc3f37d290ff1e0d",
+      "repo": "gluztm/dsh-chief",
+      "model": "gemini",
+      "date": "2026-12-27T14:45:25.000+08:00",
+      "language": "JavaScript",
+      "stars": 229
+    },
+    {
+      "sha": "0a9c325e740f138b7dee705e54a2055cb7f89fc3",
+      "repo": "finch-xu/GetCat",
+      "model": "gemini",
+      "date": "2026-12-27T13:53:19.000+08:00",
+      "language": "Rust",
+      "stars": 107
+    },
+    {
+      "sha": "afbdebdfdca35c5ba0e8551671f725d1e21a523a",
+      "repo": "finch-xu/GetCat",
+      "model": "gemini",
+      "date": "2026-12-27T13:41:42.000+08:00",
+      "language": "Rust",
+      "stars": 107
+    },
+    {
+      "sha": "2615607f52c791b9fb6d8be471ea35ba10092ecf",
+      "repo": "xiaoxuan19911030-commits/LocalMediaManager",
+      "model": "gemini",
+      "date": "2026-12-27T13:40:07.000+09:00",
+      "language": "C#",
+      "stars": 291
+    },
+    {
+      "sha": "4de38ea985e0d4cbfb1e17bad5421f3c68267125",
+      "repo": "floor/material",
+      "model": "gemini",
+      "date": "2026-12-27T03:05:30.000+01:00",
+      "language": "TypeScript",
+      "stars": 61
+    },
+    {
+      "sha": "9c13ecd4eeae44079d9a5b22c411078ffa625524",
+      "repo": "floor/material",
+      "model": "gemini",
+      "date": "2026-12-27T03:05:30.000+01:00",
+      "language": "TypeScript",
+      "stars": 61
+    },
+    {
+      "sha": "2035f3f2f8f17ea533d38329dfd722abac8c4dc1",
+      "repo": "floor/material",
+      "model": "gemini",
+      "date": "2026-12-27T03:04:59.000+01:00",
+      "language": "TypeScript",
+      "stars": 61
+    },
+    {
+      "sha": "89432df75e7e55fb825b79a4a2a0936153a6a7a1",
+      "repo": "floor/material",
+      "model": "gemini",
+      "date": "2026-12-27T03:04:59.000+01:00",
+      "language": "TypeScript",
+      "stars": 61
+    },
+    {
+      "sha": "95bec7105dfbf3688c9c6ccf016cd2cc1c3c4631",
+      "repo": "swc-project/swc-next",
+      "model": "gemini",
+      "date": "2026-12-27T10:43:15.000+09:00",
+      "language": "Rust",
+      "stars": 111
+    },
+    {
+      "sha": "4e477e5deb2959a599d0e8c2b26270f23fe14f02",
+      "repo": "gluztm/dsh-chief",
+      "model": "gemini",
+      "date": "2026-12-27T09:32:04.000+08:00",
+      "language": "JavaScript",
+      "stars": 229
+    },
+    {
+      "sha": "f39b95671abdd5e4d259f5c8db43f8b882502cdb",
+      "repo": "gluztm/dsh-chief",
+      "model": "gemini",
+      "date": "2026-12-27T09:07:37.000+08:00",
+      "language": "JavaScript",
+      "stars": 229
+    },
+    {
+      "sha": "eee872bb0e7bd795722c6ea0a66880f7494b535c",
+      "repo": "gluztm/dsh-chief",
+      "model": "gemini",
+      "date": "2026-12-27T08:19:50.000+08:00",
+      "language": "JavaScript",
+      "stars": 229
+    }
+  ],
+  "totals": {
+    "claude": 31,
+    "openai_codex": 36,
+    "gemini": 29
+  },
+  "repos_tracked": 48,
+  "repo_activity": {
+    "BasedHardware/omi": {
+      "weekly_total": 1358
+    },
+    "ombrine/ombrine": {
+      "weekly_total": 252
+    },
+    "frostwire/frostwire": {
+      "weekly_total": 138
+    },
+    "finch-xu/GetCat": {
+      "weekly_total": 2
+    },
+    "xLightsSequencer/xLights": {
+      "weekly_total": 69
+    },
+    "ginlix-ai/LangAlpha": {
+      "weekly_total": 47
+    },
+    "jotage0410/genealogia-brasil": {
+      "weekly_total": 76
+    },
+    "janwilmake/openpolsia": {
+      "weekly_total": 95
+    },
+    "tedix-hq/tedix": {
+      "weekly_total": 1066
+    },
+    "OpenCommunityEdition/halo2": {
+      "weekly_total": 1104
+    },
+    "PolicyEngine/policyengine-us": {
+      "weekly_total": 883
+    },
+    "sam-dumont/immich-memories": {
+      "weekly_total": 43
+    },
+    "SciML/Sundials.jl": {
+      "weekly_total": 2
+    },
+    "AIStoryBuilders/AIStoryBuilders": {
+      "weekly_total": 8
+    },
+    "Mudcrab-Team/skyrim_decomp": {
+      "weekly_total": 5192
+    },
+    "ucxn/Bili.Libre.Speed": {
+      "weekly_total": 13
+    },
+    "mweinbach/agent-coworker": {
+      "weekly_total": 127
+    },
+    "gluztm/dsh-chief": {
+      "weekly_total": 16
+    },
+    "wingedsheep/argentum-engine": {
+      "weekly_total": 136
+    },
+    "Lahai-Roi/MDNote": {
+      "weekly_total": 1
+    },
+    "x4rd4s/open1602": {
+      "weekly_total": 58
+    },
+    "eltavine/Duck-Detector-Refactoring": {
+      "weekly_total": 10
+    },
+    "TimeWarpEngineering/timewarp-architecture": {
+      "weekly_total": 452
+    },
+    "Dittobyte/Recompia": {
+      "weekly_total": 24
+    },
+    "Silo-Server/silo-server": {
+      "weekly_total": 76
+    },
+    "domios-dev/domios": {
+      "weekly_total": 464
+    },
+    "xiaoxuan19911030-commits/LocalMediaManager": {
+      "weekly_total": 9
+    },
+    "swc-project/swc-next": {
+      "weekly_total": 26
+    },
+    "Cocoanetics/SwiftMCP": {
+      "weekly_total": 5
+    },
+    "matz/spinel": {
+      "weekly_total": 2347
+    },
+    "zer0ducksgiven/Gran-Turismo-4-ReGPU": {
+      "weekly_total": 89
+    },
+    "samcorcos/legatum": {
+      "weekly_total": 166
+    },
+    "horizon-rust/horizon-mods": {
+      "weekly_total": 113
+    },
+    "phase-rs/phase": {
+      "weekly_total": 239
+    },
+    "climate-federation/legoESM": {
+      "weekly_total": 602
+    },
+    "visualboyadvance-m/visualboyadvance-m": {
+      "weekly_total": 31
+    },
+    "OneUptime/oneuptime": {
+      "weekly_total": 1248
+    },
+    "floor/material": {
+      "weekly_total": 95
+    },
+    "ErrorLSC/Polars.NET": {
+      "weekly_total": 114
+    },
+    "robocode-dev/tank-royale": {
+      "weekly_total": 88
+    },
+    "ScriptedAlchemy/tracedecay": {
+      "weekly_total": 446
+    },
+    "Timon2306/oxigram": {
+      "weekly_total": 18
+    },
+    "britchie4/Loupe": {
+      "weekly_total": 8
+    },
+    "TimeWarpEngineering/timewarp-nuru": {
+      "weekly_total": 1311
+    },
+    "avivsinai/agent-message-queue": {
+      "weekly_total": 67
+    },
+    "michaeldale/velocity9x": {
+      "weekly_total": 119
+    },
+    "LanternOps/breeze": {
+      "weekly_total": 142
+    },
+    "darlinghq/darling": {
+      "weekly_total": 3130
+    }
+  }
+}
